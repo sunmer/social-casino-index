@@ -10,8 +10,8 @@
   "methodology": "https://socialcasinoindex.com/methodology/",
   "listingVersion": "useful-benefits-2",
   "order": "Highest immediate no-purchase signup Sweeps Coins (SC) first. Equal amounts break by the number of supported benefit areas, then by name. Affiliate status never affects order.",
-  "generatedAt": "2026-12-02T02:42:50.746Z",
-  "lastCheckedAt": "2026-12-02T02:25:56.343Z",
+  "generatedAt": "2026-12-03T07:37:45.678Z",
+  "lastCheckedAt": "2026-12-03T07:17:38.124Z",
   "disclosure": "Some Social Casino Index links are affiliate links. Compensation never affects order or values.",
   "responsibleGambling": "Players must be 21+ or 18+ depending on state. Help: 1-800-GAMBLER.",
   "offerBlockedStates": [
@@ -41,10 +41,11 @@
         "label": "2.5 SC free",
         "note": "On signup; no purchase",
         "conditions": [
-          "Register now to claim the welcome reward."
+          "Every new player receives the reward.",
+          "Added automatically upon joining."
         ],
-        "sourceUrl": "https://www.mcluck.com/promotions",
-        "observedAt": "2026-12-02T02:31:09.315Z"
+        "sourceUrl": "https://blog.mcluck.com/promo-codes/mcluck-birthday-promo-code/",
+        "observedAt": "2026-12-03T07:37:31.577Z"
       },
       "firstPurchaseOffer": {
         "label": "25 SC for $9.99",
@@ -62,43 +63,40 @@
         "label": "Daily login reward",
         "note": "Amount not stated",
         "conditions": [
-          "Login every 24 hours to claim free Gold Coins and Sweepstakes Coins."
+          "Log in daily to claim rewards.",
+          "The reward amount and coin type are not stated."
         ],
-        "sourceUrl": "https://blog.mcluck.com/promo-codes/",
-        "observedAt": "2026-12-02T02:39:19.658Z"
+        "sourceUrl": "https://www.mcluck.com/promotions",
+        "observedAt": "2026-12-03T07:23:53.956Z"
       },
       "payoutTime": {
         "label": "3-5 business days",
         "note": "Processing; cash",
-        "conditions": [
-          "Processing times are estimates and may vary.",
-          "Prize redemptions may take up to 10 days to process."
-        ],
         "stage": "processing",
         "method": "cash",
         "sourceUrl": "https://blog.mcluck.com/faq/minimum-redemption-amount/",
-        "observedAt": "2026-12-02T02:33:51.572Z"
+        "observedAt": "2026-12-03T07:27:18.479Z"
       },
       "redemptionMinimums": {
         "cash": {
           "label": "75 SC",
           "note": "Cash redemption minimum.",
           "conditions": [
-            "Cash and gift card prizes have separate minimum redemption requirements."
+            "Sweepstakes Coins must be qualifying."
           ],
           "method": "cash",
           "sourceUrl": "https://blog.mcluck.com/faq/minimum-redemption-amount/",
-          "observedAt": "2026-12-02T02:33:51.572Z"
+          "observedAt": "2026-12-03T07:27:18.479Z"
         },
         "giftCard": {
           "label": "10 SC",
           "note": "Gift-card redemption minimum.",
           "conditions": [
-            "Cash and gift card prizes have separate minimum redemption requirements."
+            "Sweepstakes Coins must be qualifying."
           ],
           "method": "gift_card",
           "sourceUrl": "https://blog.mcluck.com/faq/minimum-redemption-amount/",
-          "observedAt": "2026-12-02T02:33:51.572Z"
+          "observedAt": "2026-12-03T07:27:18.479Z"
         },
         "general": null
       },
@@ -106,7 +104,7 @@
         "Cash prizes",
         "Gift cards"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
       "position": 2,
@@ -119,65 +117,64 @@
         "note": "On signup; no purchase",
         "conditions": [
           "For every new player.",
-          "Sign up and click claim; coins go straight to the account."
+          "Sign up and click claim."
         ],
         "sourceUrl": "https://spree.com/",
-        "observedAt": "2026-12-02T02:28:13.818Z"
+        "observedAt": "2026-12-03T07:20:17.942Z"
       },
       "firstPurchaseOffer": {
         "label": "30 SC for $9.99",
         "note": "3 SC per $1. First purchase only.",
         "conditions": [
           "Available on the first purchase.",
-          "Advertises an instant 200% Boost.",
-          "30 free SC are provided right away."
+          "Advertised as an instant 200% Boost.",
+          "Coins are provided right away."
         ],
         "priceUsd": 9.99,
         "sourceUrl": "https://spree.com/",
-        "observedAt": "2026-12-02T02:28:13.818Z"
+        "observedAt": "2026-12-03T07:20:17.942Z"
       },
       "dailyReward": {
         "label": "0.3 SC daily",
         "note": "No purchase required",
         "conditions": [
-          "Claim every 24 hours via the ‘Claim Daily Coins’ button.",
-          "No purchase is required."
+          "SC login bonus is claimable every 24 hours.",
+          "GC can be claimed daily when playing in GC.",
+          "Click the ‘Claim Daily Coins’ button; coins go straight to the balance."
         ],
         "sourceUrl": "https://spree.com/",
-        "observedAt": "2026-12-02T02:28:13.818Z"
+        "observedAt": "2026-12-03T07:20:17.942Z"
       },
       "payoutTime": {
         "label": "Up to 10 days (type unspecified)",
-        "note": "Request to receipt; cash",
-        "conditions": [
-          "Gift cards are described as the fastest redemption option.",
-          "Redemption times are not always the same and the prize might arrive quicker."
-        ],
-        "stage": "end_to_end",
-        "method": "cash",
-        "sourceUrl": "https://spree.com/",
-        "observedAt": "2026-10-17T10:44:07.381Z"
+        "note": "Processing; method varies",
+        "stage": "processing",
+        "method": "general",
+        "sourceUrl": "https://spree.com/sweepstakes-rules",
+        "observedAt": "2026-12-03T07:24:16.111Z"
       },
       "redemptionMinimums": {
         "cash": {
           "label": "100 SC",
           "note": "Cash redemption minimum.",
           "conditions": [
-            "The entrant must accumulate and maintain the qualifying coins and follow the redemption steps while logged in."
+            "Cash Prize may correspond to $1.00 USD for each qualifying Sweepstakes Coin redeemed.",
+            "Sponsor may charge a redemption processing fee not exceeding reasonably estimated payment-processing costs."
           ],
           "method": "cash",
           "sourceUrl": "https://spree.com/sweepstakes-rules",
-          "observedAt": "2026-12-02T02:31:27.392Z"
+          "observedAt": "2026-12-03T07:24:16.111Z"
         },
         "giftCard": {
           "label": "10 SC",
           "note": "Gift-card redemption minimum.",
           "conditions": [
-            "The entrant must accumulate and maintain the qualifying coins and follow the redemption steps while logged in."
+            "Gift Card Prize may correspond to $1.00 USD for each qualifying Sweepstakes Coin redeemed.",
+            "Sponsor may charge a redemption processing fee not exceeding reasonably estimated payment-processing costs."
           ],
           "method": "gift_card",
           "sourceUrl": "https://spree.com/sweepstakes-rules",
-          "observedAt": "2026-12-02T02:31:27.392Z"
+          "observedAt": "2026-12-03T07:24:16.111Z"
         },
         "general": null
       },
@@ -185,7 +182,7 @@
         "Cash prizes",
         "Gift cards"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
       "position": 3,
@@ -198,10 +195,13 @@
         "note": "5 SC total over 3 days",
         "conditions": [
           "Available to claim after sign-up.",
-          "Day 1 awards 150,000 WOW Coins + SC 2; Day 2 awards 50,000 WOW Coins + SC 1.5; Day 3 awards 50,000 WOW Coins + SC 1.5."
+          "Day 1 provides 150,000 WOW Coins + SC 2.",
+          "Day 2 provides 50,000 WOW Coins + SC 1.5.",
+          "Day 3 provides 50,000 WOW Coins + SC 1.5."
         ],
+        "promoCode": "WOWBONUS2026",
         "sourceUrl": "https://www.wowvegas.com/promo-code",
-        "observedAt": "2026-12-02T02:30:55.551Z"
+        "observedAt": "2026-12-03T07:23:39.414Z"
       },
       "firstPurchaseOffer": {
         "label": "30 SC for $9.99",
@@ -214,7 +214,7 @@
         ],
         "priceUsd": 9.99,
         "sourceUrl": "https://www.wowvegas.com/promo-code",
-        "observedAt": "2026-12-02T02:30:55.551Z"
+        "observedAt": "2026-12-03T07:23:39.414Z"
       },
       "dailyReward": {
         "label": "Variable daily reward",
@@ -222,21 +222,21 @@
         "conditions": [
           "Log in to your WOW Vegas account.",
           "Check the Daily Drops section from the homepage or promotions page.",
-          "The reward is a surprise reward; no spins and no purchases are required."
+          "Claim your surprise reward – no spins, no purchases, just free fun!"
         ],
         "sourceUrl": "https://help.wowvegas.com/en/articles/11969957-how-can-i-earn-free-sc-on-wow-vegas",
-        "observedAt": "2026-12-02T02:27:45.615Z"
+        "observedAt": "2026-12-03T07:19:44.945Z"
       },
       "payoutTime": {
         "label": "Up to 3 business days",
         "note": "Processing; Rising-Silver tiers",
         "conditions": [
-          "Processing time applies by VIP status."
+          "Rising, Shooting Star, Blue, Bronze & Silver: Within 3 business days."
         ],
         "stage": "processing",
-        "method": "unspecified",
+        "method": "general",
         "sourceUrl": "https://help.wowvegas.com/en/articles/10676690-how-long-does-a-redemption-take",
-        "observedAt": "2026-12-02T02:37:04.396Z"
+        "observedAt": "2026-12-03T07:30:52.663Z"
       },
       "redemptionMinimums": {
         "cash": {
@@ -247,7 +247,7 @@
           ],
           "method": "cash",
           "sourceUrl": "https://help.wowvegas.com/en/articles/10676686-how-do-i-redeem",
-          "observedAt": "2026-12-02T02:36:03.926Z"
+          "observedAt": "2026-12-03T07:29:37.611Z"
         },
         "giftCard": {
           "label": "20 SC",
@@ -257,7 +257,7 @@
           ],
           "method": "gift_card",
           "sourceUrl": "https://help.wowvegas.com/en/articles/10676686-how-do-i-redeem",
-          "observedAt": "2026-12-02T02:36:03.926Z"
+          "observedAt": "2026-12-03T07:29:37.611Z"
         },
         "general": null
       },
@@ -265,7 +265,7 @@
         "Cash prizes",
         "Gift cards"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
       "position": 4,
@@ -281,17 +281,17 @@
           "No initial purchase is needed."
         ],
         "sourceUrl": "https://help.crowncoinscasino.com/en/articles/9183356-is-there-a-welcome-bonus-available-when-signing-up",
-        "observedAt": "2026-12-02T02:36:19.346Z"
+        "observedAt": "2026-12-03T07:29:57.909Z"
       },
       "firstPurchaseOffer": null,
       "dailyReward": {
         "label": "Daily login reward",
         "note": "Amount not stated",
         "conditions": [
-          "Log in, open Rewards, then select Daily Bonus in the Crown Lounge to view and claim the available daily reward."
+          "Log in, open Rewards, and select Daily Bonus in the Crown Lounge window to view and claim the available daily reward."
         ],
         "sourceUrl": "https://help.crowncoinscasino.com/en/articles/9183348-how-to-check-my-daily-bonus-status",
-        "observedAt": "2026-12-02T02:28:18.990Z"
+        "observedAt": "2026-12-03T07:20:24.321Z"
       },
       "payoutTime": {
         "label": "24-72 hours",
@@ -302,7 +302,7 @@
         "stage": "approval",
         "method": "general",
         "sourceUrl": "https://help.crowncoinscasino.com/en/articles/11835859-redemption-faqs",
-        "observedAt": "2026-12-02T02:31:32.559Z"
+        "observedAt": "2026-12-03T07:24:22.898Z"
       },
       "redemptionMinimums": {
         "cash": null,
@@ -315,13 +315,13 @@
           ],
           "method": "general",
           "sourceUrl": "https://help.crowncoinscasino.com/en/articles/11835859-redemption-faqs",
-          "observedAt": "2026-12-02T02:31:32.559Z"
+          "observedAt": "2026-12-03T07:24:22.898Z"
         }
       },
       "prizeTypes": [
         "Cash prizes"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
       "position": 5,
@@ -333,22 +333,22 @@
         "label": "2 SC free",
         "note": "On signup; no purchase",
         "conditions": [
-          "Upon successful registration.",
-          "Each player will receive the free welcome offer."
+          "Upon successful registration",
+          "Each player will receive the offer"
         ],
         "sourceUrl": "https://help.chumbacasino.com/article/CHU-Can-I-play-for-free-How-can-I-get-free-Sweeps-Coins-Birthday-Gifts-or-Promotional-Offers",
-        "observedAt": "2026-12-02T02:41:59.867Z"
+        "observedAt": "2026-12-03T07:36:39.700Z"
       },
       "firstPurchaseOffer": null,
       "dailyReward": {
         "label": "Daily login reward",
         "note": "Amount not stated",
         "conditions": [
-          "Eligible players may receive it.",
-          "Claim by logging in and checking the Chumba Casino \"Get Coins\" page for daily gifts."
+          "Eligible players may receive the gift",
+          "Log in and check the Chumba Casino \"Get Coins\" page for daily gifts"
         ],
         "sourceUrl": "https://help.chumbacasino.com/article/CHU-Can-I-play-for-free-How-can-I-get-free-Sweeps-Coins-Birthday-Gifts-or-Promotional-Offers",
-        "observedAt": "2026-12-02T02:41:59.867Z"
+        "observedAt": "2026-12-03T07:36:39.700Z"
       },
       "payoutTime": null,
       "redemptionMinimums": {
@@ -380,7 +380,7 @@
         "Cash prizes",
         "Gift cards"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
       "position": 6,
@@ -393,26 +393,26 @@
         "note": "10 SC total in stages; opt-in needed for full reward",
         "conditions": [
           "Initial Registration provides 20,000 GC and 2 SC.",
-          "The stated 120,000 GC and 10 SC total includes phone verification, email consent, SMS consent, daily login, Facebook, and Google actions.",
+          "The stated total includes Phone Verification, Email Consent, SMS Consent, Daily Login, Facebook, and Google actions.",
           "Available only to new players who consent to receive communications.",
-          "The bonus is credited immediately after successful registration.",
+          "Create an account by providing name, address, email, and password.",
           "No purchase is necessary."
         ],
         "sourceUrl": "https://www.zulacasino.com/promotions/promo/zula-casino-sign-up-promotion",
-        "observedAt": "2026-12-02T02:34:13.756Z"
+        "observedAt": "2026-12-03T07:27:47.166Z"
       },
       "firstPurchaseOffer": null,
       "dailyReward": {
         "label": "Daily login reward",
         "note": "Amount not stated",
         "conditions": [
-          "Eligible registered Zula Casino players must log in daily.",
-          "The bonus is available right after registration and is claimed at the Zula Casino Coin Store once per day.",
-          "The stated daily reward is GC + SC, with no amounts specified.",
-          "No purchase is required."
+          "Available to eligible registered Zula Casino players.",
+          "Sign up for free to take advantage.",
+          "Claim in the Zula Casino Coin Store once per day.",
+          "The bonus is available right after registration."
         ],
         "sourceUrl": "https://www.zulacasino.com/promotions/promo/daily-login-bonus",
-        "observedAt": "2026-12-02T02:28:47.170Z"
+        "observedAt": "2026-12-03T07:20:55.272Z"
       },
       "payoutTime": null,
       "redemptionMinimums": {
@@ -420,13 +420,12 @@
           "label": "50 SC",
           "note": "Cash redemption minimum.",
           "conditions": [
-            "The minimum is 50 Sweeps Coins per day.",
-            "Cash prize redemptions are paid in USD.",
+            "Prizes redeemed for cash are paid in USD.",
             "The operator may require use of the same payment method used to purchase Gold Coins."
           ],
           "method": "cash",
           "sourceUrl": "https://www.zulacasino.com/api/Document/ContentPage/sweeps-rules.pdf",
-          "observedAt": "2026-12-02T02:31:50.533Z"
+          "observedAt": "2026-12-03T07:24:45.340Z"
         },
         "giftCard": null,
         "general": null
@@ -434,60 +433,26 @@
       "prizeTypes": [
         "Cash prizes"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
       "position": 7,
-      "name": "LuckyLand Casino",
-      "slug": "luckyland",
-      "profileUrl": "https://socialcasinoindex.com/redemption-times/luckyland/",
-      "summary": "2 SC free at sign-up.",
-      "signupBonus": {
-        "label": "2 SC free",
-        "note": "On signup; no purchase",
-        "conditions": [
-          "Claim your exclusive welcome gift of GC777K and SC2"
-        ],
-        "sourceUrl": "https://luckylandcasino.com/",
-        "observedAt": "2026-12-02T02:32:06.409Z"
-      },
-      "firstPurchaseOffer": null,
-      "dailyReward": {
-        "label": "Daily login reward",
-        "note": "Amount not stated",
-        "conditions": [
-          "Free daily login bonus",
-          "Claimed by logging in"
-        ],
-        "sourceUrl": "https://luckylandcasino.com/",
-        "observedAt": "2026-12-02T02:32:06.409Z"
-      },
-      "payoutTime": null,
-      "redemptionMinimums": {
-        "cash": null,
-        "giftCard": null,
-        "general": null
-      },
-      "prizeTypes": [],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
-    },
-    {
-      "position": 8,
       "name": "YAY Casino",
       "slug": "yay-casino",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/yay-casino/",
       "summary": "1 SC free at sign-up. 18 SC for $4.99 on your first purchase (3.61 SC per $1). Cash out from 50 SC.",
       "signupBonus": {
         "label": "1 SC free",
-        "note": "Up to 12 SC with 7-day tasks",
+        "note": "On signup; no purchase",
         "conditions": [
-          "New players only.",
-          "The registration step alone awards 5,000 GC + 1 SC.",
-          "The stated total includes phone verification, email and SMS opt-ins, a first daily-bonus claim, and a 150-spin SC-mode challenge within the first 7 days.",
-          "Includes 20 free spins on Yay Devil Fire 2, stated at 0.1 SC/spin."
+          "Immediate registration allocation is 5,000 GC + 1 SC.",
+          "Phone verification awards 5,000 GC.",
+          "Email and SMS opt-ins each award 10,000 GC + 1 SC.",
+          "The first daily-bonus claim awards 10,000 GC + 1 SC.",
+          "The new-player spin challenge requires 150 SC-mode spins within the first 7 days and awards 80,000 GC + 8 SC."
         ],
         "sourceUrl": "https://www.yaycasino.com/promotions/promo/social-casino-sign-up-promotion",
-        "observedAt": "2026-12-02T02:35:32.111Z"
+        "observedAt": "2026-12-03T07:29:01.788Z"
       },
       "firstPurchaseOffer": {
         "label": "18 SC for $4.99",
@@ -514,13 +479,12 @@
         "label": "1-3 days (type unspecified)",
         "note": "Request to receipt; virtual card",
         "conditions": [
-          "Source says winnings can be received within 1 to 3 days.",
-          "After submitting a redemption request, source says to wait at least 24 hours for approval and processing."
+          "The guide separately says to wait at least 24 hours after submitting a redemption request for Yay Casino to approve and process it."
         ],
         "stage": "end_to_end",
         "method": "virtual_card",
         "sourceUrl": "https://www.yaycasino.com/blog/how-to-redeem-your-sweeps-coins-at-yay-casino-2026-guide/",
-        "observedAt": "2026-12-02T02:30:03.563Z"
+        "observedAt": "2026-12-03T07:22:31.178Z"
       },
       "redemptionMinimums": {
         "cash": {
@@ -539,34 +503,35 @@
           "label": "50 SC",
           "note": "General redemption minimum; cash method not established.",
           "conditions": [
-            "Must be verified as an Eligible Participant and account details must match."
+            "Per day."
           ],
           "method": "general",
           "sourceUrl": "https://www.yaycasino.com/api/Document/ContentPage/sweeps-rules.pdf",
-          "observedAt": "2026-12-02T02:32:46.199Z"
+          "observedAt": "2026-12-03T07:25:56.705Z"
         }
       },
       "prizeTypes": [
         "Cash prizes"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
-      "position": 9,
+      "position": 8,
       "name": "Sportzino",
       "slug": "sportzino",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/sportzino/",
       "summary": "1 SC free at sign-up. Redeem prizes from 50 SC.",
       "signupBonus": {
         "label": "1 SC free",
-        "note": "Up to 7 SC with tasks",
+        "note": "7 SC total in stages",
         "conditions": [
-          "The initial registration allocation is 20,000 GC + 1 Sweeps Coin and automatically reflects in the balance once logged in.",
-          "The stated total requires additional tasks: Facebook connection, phone verification, email-notification consent, SMS-notification consent, first daily login bonus, and Google sign-in.",
-          "All tasks are stated to be free."
+          "Only for new players.",
+          "Immediate registration allocation is 20,000 GC + 1 Sweeps Coin.",
+          "The stated total requires account registration, Facebook connection, phone verification, email and SMS consent, first daily login, and Google sign-in.",
+          "The page also advertises a separate “up to GC 1.5M and SC 42*” statement and says additional rewards may come from exclusive new-player offers."
         ],
         "sourceUrl": "https://sportzino.com/promotions/promo/sign-up-promotion",
-        "observedAt": "2026-12-02T02:34:25.537Z"
+        "observedAt": "2026-12-03T07:28:00.590Z"
       },
       "firstPurchaseOffer": null,
       "dailyReward": {
@@ -575,10 +540,10 @@
         "conditions": [
           "Day 1 reward is stated as GC 20,000 + 1 SC.",
           "Claim window is every 24 hours.",
-          "The streak goal is 7 days."
+          "The streak goal is 7 days; users must return every 24 hours to keep it active."
         ],
         "sourceUrl": "https://sportzino.com/promotions/promo/daily-login-bonus",
-        "observedAt": "2026-12-02T02:28:58.088Z"
+        "observedAt": "2026-12-03T07:21:08.688Z"
       },
       "payoutTime": null,
       "redemptionMinimums": {
@@ -587,19 +552,16 @@
         "general": {
           "label": "50 SC",
           "note": "General redemption minimum; cash method not established.",
-          "conditions": [
-            "Minimum applies per redeem request."
-          ],
-          "method": "general",
+          "method": "unspecified",
           "sourceUrl": "https://sportzino.com/api/Document/ContentPage/sweeps-rules.pdf",
-          "observedAt": "2026-12-02T02:31:55.677Z"
+          "observedAt": "2026-12-03T07:24:51.793Z"
         }
       },
       "prizeTypes": [],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
-      "position": 10,
+      "position": 9,
       "name": "Chanced",
       "slug": "chanced",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/chanced/",
@@ -610,12 +572,12 @@
         "label": "Daily login reward",
         "note": "Amount not stated",
         "conditions": [
-          "Requires signing into a Customer Account, selecting \"store\", then \"daily boost\", and clicking \"claim\".",
-          "Can only be claimed once per day; the clock resets every 24 hours.",
-          "The Sweeps Coin amount is not stated."
+          "Requires signing into a Customer Account, opening \"store\" then \"daily boost,\" and clicking \"claim.\"",
+          "Claimable once per day; the clock resets every 24 hours.",
+          "The Sweeps Coins amount is not stated."
         ],
         "sourceUrl": "https://chanced.com/sweeps-rules/",
-        "observedAt": "2026-12-02T02:35:20.213Z"
+        "observedAt": "2026-12-03T07:28:46.179Z"
       },
       "payoutTime": null,
       "redemptionMinimums": {
@@ -625,18 +587,18 @@
           "label": "100 SC",
           "note": "General redemption minimum; cash method not established.",
           "conditions": [
-            "Sponsor/Promoter only processes a redemption with redeemed prize value of US$100 or more."
+            "Sponsor/Promoter will only process a prize redemption if the redeemed value is US$100 or more."
           ],
           "method": "general",
           "sourceUrl": "https://chanced.com/sweeps-rules/",
-          "observedAt": "2026-12-02T02:35:20.213Z"
+          "observedAt": "2026-12-03T07:28:46.179Z"
         }
       },
       "prizeTypes": [],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
-      "position": 11,
+      "position": 10,
       "name": "Dorados",
       "slug": "dorados",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/dorados/",
@@ -657,12 +619,13 @@
         "label": "Up to 10 business days",
         "note": "Processing; method varies",
         "conditions": [
-          "The operator may fulfill the redemption through multiple payments over several days rather than a single transaction."
+          "The operator may fulfill a Prize redemption through multiple payments over several days.",
+          "Further delays may result from incomplete or pending verification, additional Payment Method or financial-account checks, or fraud-prevention reviews."
         ],
         "stage": "processing",
         "method": "general",
         "sourceUrl": "https://dorados.com/en/sweepstakes-rules",
-        "observedAt": "2026-12-02T02:30:15.507Z"
+        "observedAt": "2026-12-03T07:22:45.509Z"
       },
       "redemptionMinimums": {
         "cash": null,
@@ -673,23 +636,71 @@
           "conditions": [
             "Amounts below the threshold are not eligible for redemption."
           ],
-          "method": "unspecified",
+          "method": "general",
           "sourceUrl": "https://dorados.com/en/sweepstakes-rules",
-          "observedAt": "2026-12-02T02:30:15.507Z"
+          "observedAt": "2026-12-03T07:22:45.509Z"
         }
       },
       "prizeTypes": [
         "Cash prizes"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
+    },
+    {
+      "position": 11,
+      "name": "Fortune Wins",
+      "slug": "fortune-wins",
+      "profileUrl": "https://socialcasinoindex.com/redemption-times/fortune-wins/",
+      "summary": "5,700 FC at sign-up, no purchase needed.",
+      "signupBonus": {
+        "label": "5,700 FC",
+        "note": "No purchase required; see claim conditions",
+        "conditions": [
+          "Day 1 total is 700,000 GC + 5,700 FC.",
+          "Day 1 bonuses require completion of the listed bonus actions.",
+          "FC is described by the source as a distinct denomination; the page only gives an approximate SC equivalent for the larger sign-up offer."
+        ],
+        "sourceUrl": "https://fortunewins.com/promotions/promo/sign-up-bonus",
+        "observedAt": "2026-12-03T07:25:49.743Z"
+      },
+      "firstPurchaseOffer": null,
+      "dailyReward": {
+        "label": "Increasing daily reward",
+        "note": "Fixed daily SC not established",
+        "conditions": [
+          "Free GC and FC are claimed every 24 hours.",
+          "The bonus is part of a 7-day consecutive-login streak.",
+          "Amounts vary by day; Day 7 has a grand final bonus.",
+          "Missing a day resets progress."
+        ],
+        "sourceUrl": "https://fortunewins.com/promotions/promo/daily-bonus",
+        "observedAt": "2026-12-03T07:22:01.923Z"
+      },
+      "payoutTime": null,
+      "redemptionMinimums": {
+        "cash": null,
+        "giftCard": null,
+        "general": null
+      },
+      "prizeTypes": [],
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
       "position": 12,
       "name": "High 5 Casino",
       "slug": "high5",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/high5/",
-      "summary": "0.1 SC for $9.99 in a coin package (0.01 SC per $1). Gift cards from $50. Delivery after approval takes 3-5 business days.",
-      "signupBonus": null,
+      "summary": "200 Spins for $9.99 with a purchase. 0.1 SC for $9.99 in a coin package (0.01 SC per $1). Gift cards from $50.",
+      "signupBonus": {
+        "label": "200 Spins for $9.99",
+        "note": "Purchase required. Advertised maximum; conditions apply",
+        "conditions": [
+          "For new sign-ups; provides up to 200 Spins on Billionaire’s Bank for $9.99."
+        ],
+        "priceUsd": 9.99,
+        "sourceUrl": "https://high5casino.com/promotions/sign-up-bonus/",
+        "observedAt": "2026-12-03T07:30:45.522Z"
+      },
       "firstPurchaseOffer": {
         "label": "0.1 SC for $9.99",
         "note": "0.01 SC per $1. Purchase package.",
@@ -704,47 +715,88 @@
         "label": "Daily login reward",
         "note": "Amount not stated",
         "conditions": [
-          "Log in every day to get FREE Sweeps Coins, Game Coins, and Diamonds Daily."
+          "Log in every day to claim FREE Sweeps Coins, Game Coins, and Diamonds; amounts are not stated."
         ],
         "sourceUrl": "https://high5casino.com/promotions/daily-bonus/",
-        "observedAt": "2026-12-02T02:29:24.103Z"
+        "observedAt": "2026-12-03T07:21:41.201Z"
       },
       "payoutTime": {
         "label": "3-5 business days",
         "note": "Delivery after approval; bank",
+        "conditions": [
+          "The stated window is typical; no prior Trustly purchase is required."
+        ],
         "stage": "transfer",
         "method": "bank",
         "sourceUrl": "https://high5casino.com/helpcenter/how-to-redeem-real-prizes/",
-        "observedAt": "2026-12-02T02:32:23.581Z"
+        "observedAt": "2026-12-03T07:25:26.965Z"
       },
+      "redemptionMinimums": {
+        "cash": null,
+        "giftCard": null,
+        "general": {
+          "label": "100 SC",
+          "note": "General redemption minimum; cash method not established.",
+          "conditions": [
+            "The same instruction states a 50 SC minimum for Prizeout."
+          ],
+          "method": "general",
+          "sourceUrl": "https://high5casino.com/helpcenter/how-to-redeem-real-prizes/",
+          "observedAt": "2026-12-03T07:25:26.965Z"
+        }
+      },
+      "prizeTypes": [
+        "Cash prizes",
+        "Gift cards"
+      ],
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
+    },
+    {
+      "position": 13,
+      "name": "Jackpota",
+      "slug": "jackpota",
+      "profileUrl": "https://socialcasinoindex.com/redemption-times/jackpota/",
+      "summary": "100% extra coins welcome reward; purchase requirements are not confirmed.",
+      "signupBonus": {
+        "label": "100% extra coins",
+        "note": "Purchase requirement unconfirmed",
+        "conditions": [
+          "Advertises 100% more coins and 75 free spins when joining; no Gold Coin amount or purchase condition is stated."
+        ],
+        "sourceUrl": "https://www.jackpota.com/",
+        "observedAt": "2026-12-03T07:17:53.306Z"
+      },
+      "firstPurchaseOffer": null,
+      "dailyReward": {
+        "label": "Daily Gold Coins",
+        "note": "Entertainment credits",
+        "conditions": [
+          "Free Gold Coins are available by logging into an account every 24 hours.",
+          "The page also mentions referrals and joining the community on social media as ways to get free Gold Coins.",
+          "No Gold Coin amount is stated."
+        ],
+        "sourceUrl": "https://www.jackpota.com/",
+        "observedAt": "2026-12-03T07:17:53.306Z"
+      },
+      "payoutTime": null,
       "redemptionMinimums": {
         "cash": null,
         "giftCard": null,
         "general": null
       },
       "prizeTypes": [
-        "Cash prizes",
-        "Gift cards"
+        "Entertainment credits"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
-      "position": 13,
+      "position": 14,
       "name": "Lucky Bunny",
       "slug": "lucky-bunny",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/lucky-bunny/",
-      "summary": "18 SC total + 180,000 Gold Coins for $6.99 in a coin package. Cash out from 100 SC. Delivery after approval takes up to 5 business days.",
+      "summary": "Cash out from 100 SC. Delivery after approval takes up to 5 business days.",
       "signupBonus": null,
-      "firstPurchaseOffer": {
-        "label": "18 SC total + 180,000 Gold Coins for $6.99",
-        "note": "See purchase and claim conditions",
-        "conditions": [
-          "The package display shows “18” and “free” alongside $18 and a $6.99 price."
-        ],
-        "priceUsd": 6.99,
-        "sourceUrl": "https://luckybunny.fun/",
-        "observedAt": "2026-12-02T02:26:30.553Z"
-      },
+      "firstPurchaseOffer": null,
       "dailyReward": {
         "label": "Daily login reward",
         "note": "Amount not stated",
@@ -784,10 +836,45 @@
       "prizeTypes": [
         "Cash prizes"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
-      "position": 14,
+      "position": 15,
+      "name": "LuckyLand Casino",
+      "slug": "luckyland",
+      "profileUrl": "https://socialcasinoindex.com/redemption-times/luckyland/",
+      "summary": "2 SC total + 777,000 GC welcome reward; purchase requirements are not confirmed.",
+      "signupBonus": {
+        "label": "2 SC total + 777,000 Gold Coins",
+        "note": "Purchase requirement unconfirmed",
+        "conditions": [
+          "Claim your exclusive welcome gift."
+        ],
+        "sourceUrl": "https://luckylandcasino.com/",
+        "observedAt": "2026-12-03T07:25:05.117Z"
+      },
+      "firstPurchaseOffer": null,
+      "dailyReward": {
+        "label": "Daily login reward",
+        "note": "Amount not stated",
+        "conditions": [
+          "Claim is described as a free daily login bonus.",
+          "Amount is not stated."
+        ],
+        "sourceUrl": "https://luckylandcasino.com/",
+        "observedAt": "2026-12-03T07:25:05.117Z"
+      },
+      "payoutTime": null,
+      "redemptionMinimums": {
+        "cash": null,
+        "giftCard": null,
+        "general": null
+      },
+      "prizeTypes": [],
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
+    },
+    {
+      "position": 16,
       "name": "Modo",
       "slug": "modo",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/modo/",
@@ -795,16 +882,16 @@
       "signupBonus": null,
       "firstPurchaseOffer": null,
       "dailyReward": {
-        "label": "Variable daily reward",
-        "note": "Fixed daily SC not established",
+        "label": "Daily login reward",
+        "note": "Amount not stated",
         "conditions": [
-          "The specific number of free Sweepstakes Coins may vary by day and is displayed on the Platform.",
-          "Requires signing into a User Account, eligibility, and clicking Claim.",
-          "Claimable once per day; the clock resets at midnight ET.",
-          "Wheel Spin events can award a variety of Sweepstakes coins."
+          "Specific number of free Sweepstakes Coins may vary by day and is displayed on the Platform.",
+          "Requires signing into an eligible User Account and clicking “Claim” on the Daily Logon Reward pop-up.",
+          "Can be claimed once per day; the daily clock resets at midnight ET.",
+          "Wheel Spin events may award a variety of Sweepstakes coins."
         ],
         "sourceUrl": "https://modo.us/promo-rules.pdf",
-        "observedAt": "2026-12-02T02:34:01.695Z"
+        "observedAt": "2026-12-03T07:27:31.583Z"
       },
       "payoutTime": {
         "label": "Typically 24 hours",
@@ -827,7 +914,7 @@
           ],
           "method": "cash",
           "sourceUrl": "https://modo.us/promo-rules.pdf",
-          "observedAt": "2026-12-02T02:34:01.695Z"
+          "observedAt": "2026-12-03T07:27:31.583Z"
         },
         "giftCard": {
           "label": "20 SC",
@@ -837,7 +924,7 @@
           ],
           "method": "gift_card",
           "sourceUrl": "https://modo.us/promo-rules.pdf",
-          "observedAt": "2026-12-02T02:34:01.695Z"
+          "observedAt": "2026-12-03T07:27:31.583Z"
         },
         "general": null
       },
@@ -845,10 +932,10 @@
         "Cash prizes",
         "Gift cards"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
-      "position": 15,
+      "position": 17,
       "name": "Rolling Riches",
       "slug": "rolling-riches",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/rolling-riches/",
@@ -859,24 +946,23 @@
         "label": "Daily login reward",
         "note": "Amount not stated",
         "conditions": [
-          "Rolling Riches may give Sweepstakes Coins as a bonus when logging on once every six hours.",
-          "The amount is not stated.",
-          "Sweepstakes Coins cannot be purchased."
+          "Rolling Riches may give Sweepstakes Coins as a login bonus once every six hours.",
+          "Sweepstakes Coins cannot be purchased.",
+          "They may also be received as a free gift with various Gold Coin packages or via a free alternative method of entry."
         ],
         "sourceUrl": "https://s3.us-west-1.amazonaws.com/aws.rollingriches.com/rollingriches/PDFs/Rolling+Riches+Terms+and+Conditions+FINAL+1-19+Paysafe.pdf",
-        "observedAt": "2026-12-02T02:36:52.903Z"
+        "observedAt": "2026-12-03T07:30:37.482Z"
       },
       "payoutTime": {
         "label": "Up to 10 business days",
         "note": "Request to receipt; bank",
         "conditions": [
-          "Identity verification processes and Payment Mediums needing additional verification may delay payments.",
-          "Redemptions over ten thousand dollars may take longer because of bank security clearance, additional scrutiny, and mandatory fraud checks."
+          "Delays may occur due to identity verification processes and Payment Mediums requiring additional verification."
         ],
         "stage": "end_to_end",
         "method": "bank",
         "sourceUrl": "https://s3.us-west-1.amazonaws.com/aws.rollingriches.com/rollingriches/PDFs/Rolling+Riches+Terms+and+Conditions+FINAL+1-19+Paysafe.pdf",
-        "observedAt": "2026-12-02T02:36:52.903Z"
+        "observedAt": "2026-12-03T07:30:37.482Z"
       },
       "redemptionMinimums": {
         "cash": null,
@@ -888,23 +974,32 @@
             "Account must be fully verified.",
             "Account details must match the verified identity exactly."
           ],
-          "method": "general",
+          "method": "unspecified",
           "sourceUrl": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/35847661821837-What-redemption-options-does-Rolling-Riches-have",
-          "observedAt": "2026-12-02T02:37:14.956Z"
+          "observedAt": "2026-12-03T07:31:05.937Z"
         }
       },
       "prizeTypes": [
         "Cash prizes"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     },
     {
-      "position": 16,
+      "position": 18,
       "name": "Zonko",
       "slug": "zonko",
       "profileUrl": "https://socialcasinoindex.com/redemption-times/zonko/",
-      "summary": "65 SC for $20 on your first purchase (3.25 SC per $1). Cash out from 100 SC. Approval takes up to 3 business days.",
-      "signupBonus": null,
+      "summary": "free Spin welcome reward; purchase requirements are not confirmed. 65 SC for $20 on your first purchase (3.25 SC per $1). Cash out from 100 SC.",
+      "signupBonus": {
+        "label": "free Spin",
+        "note": "Purchase requirement unconfirmed",
+        "conditions": [
+          "Includes a boosted Poster Pack plus some free 'Spin Coins'.",
+          "Amounts, eligibility, and purchase requirement are not stated."
+        ],
+        "sourceUrl": "https://www.zonko.com/help/faq/",
+        "observedAt": "2026-12-03T07:26:18.211Z"
+      },
       "firstPurchaseOffer": {
         "label": "65 SC for $20",
         "note": "3.25 SC per $1. First purchase only.",
@@ -929,16 +1024,17 @@
         "observedAt": "2026-12-02T02:26:53.918Z"
       },
       "payoutTime": {
-        "label": "Up to 3 business days",
-        "note": "Approval; standard tier",
+        "label": "Typically 72 hours",
+        "note": "Approval; method unspecified",
         "conditions": [
-          "Subject to necessary verification and account security checks.",
-          "May vary depending on verification requirements."
+          "The redemption period is typically up to 72 hours and includes weekends.",
+          "Once approved, an email confirms the redemption is ready to be processed.",
+          "The prize should arrive soon after depending on the bank's processing times."
         ],
         "stage": "approval",
         "method": "unspecified",
-        "sourceUrl": "https://www.zonko.com/help/play-rules/",
-        "observedAt": "2026-09-22T06:38:54.039Z"
+        "sourceUrl": "https://www.zonko.com/help/faq/",
+        "observedAt": "2026-12-03T07:26:18.211Z"
       },
       "redemptionMinimums": {
         "cash": {
@@ -958,7 +1054,7 @@
       "prizeTypes": [
         "Cash prizes"
       ],
-      "lastCheckedAt": "2026-12-02T02:25:56.343Z"
+      "lastCheckedAt": "2026-12-03T07:17:38.124Z"
     }
   ],
   "states": [

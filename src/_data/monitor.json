@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "lastAttemptedAt": "2026-12-28T16:37:25.371Z",
-  "lastReadableRunAt": "2026-12-28T16:37:25.371Z",
+  "lastAttemptedAt": "2026-12-29T14:59:36.187Z",
+  "lastReadableRunAt": "2026-12-29T14:59:36.187Z",
   "summary": {
-    "id": "2026-12-28T16-37-25-371Z-52338490137-1",
-    "observedAt": "2026-12-28T16:37:25.371Z",
+    "id": "2026-12-29T14-59-36-187Z-52546982506-1",
+    "observedAt": "2026-12-29T14:59:36.187Z",
     "extractorVersion": "1.1.1",
-    "githubRunUrl": "https://github.com/sunmer/social-casino-index/actions/runs/52338490137",
+    "githubRunUrl": "https://github.com/sunmer/social-casino-index/actions/runs/52546982506",
     "metrics": {
       "attempted": 100,
-      "readable": 91,
-      "failed": 9,
-      "deterministicFields": 32,
+      "readable": 93,
+      "failed": 7,
+      "deterministicFields": 22,
       "modelFields": 0,
-      "cached": 75
+      "cached": 76
     },
     "operators": 21,
-    "coveredFields": 112,
+    "coveredFields": 107,
     "totalFields": 168,
-    "changes": 10,
+    "changes": 2,
     "baselines": 0,
     "providerCalls": {
       "direct": 100,
-      "firecrawl": 69,
+      "firecrawl": 72,
       "brightdata": 0,
       "model": 22
     },
@@ -32,12 +32,12 @@
       "brightdata": 10,
       "model": 22
     },
-    "firecrawlCreditsReported": 61,
-    "firecrawlResponsesWithCredits": 61,
+    "firecrawlCreditsReported": 66,
+    "firecrawlResponsesWithCredits": 66,
     "repair": {
-      "operator": "dorados",
+      "operator": "yay-casino",
       "status": "extracted",
-      "recovered": 0
+      "recovered": 1
     }
   },
   "operators": [
@@ -45,12 +45,12 @@
       "slug": "jackpota",
       "name": "Jackpota",
       "productMode": "entertainment_only",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-11-30T19:10:43.644Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -58,15 +58,15 @@
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-09-24T10:29:34.240Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -74,7 +74,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -82,7 +82,7 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -90,7 +90,7 @@
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -98,7 +98,7 @@
         "verification": {
           "label": "Verification requirements",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-09-24T10:29:34.240Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -106,7 +106,7 @@
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-09-24T10:29:34.240Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -117,7 +117,7 @@
           "id": "jackpota-home",
           "url": "https://www.jackpota.com/",
           "finalUrl": "https://www.jackpota.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -141,7 +141,7 @@
           "id": "jackpota-promotions",
           "url": "https://www.jackpota.com/promotions",
           "finalUrl": "https://www.jackpota.com/promotions",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -162,14 +162,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "43bef167ce67f25d889de4b0aea2a21666234f155f7506ba00f1a59673fd1691",
+          "textHash": "00650c40e2a0949e55b5a7080f1b1b91694235f406e57d397c8f3bd6286037a5",
           "extractor": "deterministic"
         },
         {
           "id": "jackpota-discovered-a5d22965c4bd",
           "url": "https://www.jackpota.com/promotions/gc-jackpot",
           "finalUrl": "https://www.jackpota.com/promotions/gc-jackpot",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "jackpota-promotions",
           "depth": 1,
@@ -186,7 +186,7 @@
               "status": "ok"
             }
           ],
-          "textHash": "7abe8d7c7a17d4b1cc226e1d7bf5b12d64c01eb18debb0a3f17c6ad54cff91d3",
+          "textHash": "5802ef26042bde9a954dca2e70d4a7a722e61179838587250dfa8e0a380a33ca",
           "extractor": "deterministic"
         }
       ]
@@ -195,71 +195,71 @@
       "slug": "lucky-bunny",
       "name": "Lucky Bunny",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
         },
         "daily": {
           "label": "Recurring daily reward",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "status": "stale",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-28T16:37:25.371Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Previous evidence retained; not confirmed in this run."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
         },
         "playthrough": {
           "label": "Playthrough",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "status": "stale",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-28T16:37:25.371Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Previous evidence retained; not confirmed in this run."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
-          "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "status": "stale",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-28T16:37:25.371Z",
           "quotes": [],
-          "note": "Some previously supporting sources were not reconfirmed."
+          "note": "Previous evidence retained; not confirmed in this run."
         },
         "timing": {
           "label": "Published redemption timing and methods",
-          "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "status": "stale",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-28T16:37:25.371Z",
           "quotes": [],
-          "note": "Some previously supporting sources were not reconfirmed."
+          "note": "Previous evidence retained; not confirmed in this run."
         },
         "verification": {
           "label": "Verification requirements",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "status": "stale",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-28T16:37:25.371Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Previous evidence retained; not confirmed in this run."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "status": "stale",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-28T16:37:25.371Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Previous evidence retained; not confirmed in this run."
         }
       },
       "sources": [
@@ -267,12 +267,65 @@
           "id": "lucky-bunny-home",
           "url": "https://luckybunny.fun/",
           "finalUrl": "https://luckybunny.fun/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
           "offerCoverage": "not_established_by_readability",
-          "status": "failed",
+          "status": "ok",
+          "provider": "firecrawl",
+          "attempts": [
+            {
+              "provider": "direct",
+              "status": "blocked"
+            },
+            {
+              "provider": "firecrawl",
+              "status": "ok"
+            },
+            {
+              "provider": "firecrawl",
+              "status": "error",
+              "error": "response_too_large"
+            }
+          ],
+          "textHash": "2596b79c8325d85b927316a088bf9f3b1e5def4f812fd6c711869d5232f38f34",
+          "extractor": "deterministic"
+        },
+        {
+          "id": "lucky-bunny-discovered-949c4b041f29",
+          "url": "https://luckybunny.fun/page/faq",
+          "finalUrl": "https://luckybunny.fun/page/faq/",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "purpose": "discovered_terms_or_offer",
+          "discoveredFrom": "lucky-bunny-home",
+          "depth": 1,
+          "offerCoverage": "not_established_by_readability",
+          "status": "ok",
+          "provider": "firecrawl",
+          "attempts": [
+            {
+              "provider": "direct",
+              "status": "blocked"
+            },
+            {
+              "provider": "firecrawl",
+              "status": "ok"
+            }
+          ],
+          "textHash": "84f128a921a8318ee592116a2d579b9d304a7a40738362d9b6f38e277fd11f2e",
+          "extractor": "deterministic"
+        },
+        {
+          "id": "lucky-bunny-discovered-1bc33423e384",
+          "url": "https://luckybunny.fun/support-tickets",
+          "finalUrl": "https://luckybunny.fun/country-block/",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "purpose": "discovered_terms_or_offer",
+          "discoveredFrom": "lucky-bunny-discovered-949c4b041f29",
+          "depth": 2,
+          "offerCoverage": "not_established_by_readability",
+          "status": "empty",
           "provider": null,
           "attempts": [
             {
@@ -281,66 +334,17 @@
             },
             {
               "provider": "firecrawl",
-              "status": "error",
-              "error": "response_too_large"
+              "status": "empty"
             }
           ]
         },
         {
-          "id": "lucky-bunny-discovered-1356e79f36af",
-          "url": "https://luckybunny.fun/page/terms-conditions",
-          "finalUrl": "https://luckybunny.fun/page/terms-conditions/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "lucky-bunny-home",
-          "depth": 1,
-          "offerCoverage": "not_established_by_readability",
-          "status": "ok",
-          "provider": "firecrawl",
-          "attempts": [
-            {
-              "provider": "direct",
-              "status": "blocked"
-            },
-            {
-              "provider": "firecrawl",
-              "status": "ok"
-            }
-          ],
-          "textHash": "44879b4de6c1ad40e647728bc10279dc3e7d52bee4aeb7d6e821389244aa7976",
-          "extractor": "deterministic"
-        },
-        {
-          "id": "lucky-bunny-discovered-4d190256ab04",
-          "url": "https://luckybunny.fun/page/sweepstake-rules",
-          "finalUrl": "https://luckybunny.fun/page/sweepstake-rules/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "lucky-bunny-home",
-          "depth": 1,
-          "offerCoverage": "not_established_by_readability",
-          "status": "ok",
-          "provider": "firecrawl",
-          "attempts": [
-            {
-              "provider": "direct",
-              "status": "blocked"
-            },
-            {
-              "provider": "firecrawl",
-              "status": "ok"
-            }
-          ],
-          "textHash": "c80cde17cc8ab7dbedbb136beaa47ce419e8f8a69a655179d986301bf426ea6b",
-          "extractor": "deterministic"
-        },
-        {
-          "id": "lucky-bunny-discovered-3c9108fa9747",
-          "url": "https://luckybunny.fun/page/sweepstake-rules/support@luckybunny.fun",
+          "id": "lucky-bunny-discovered-e636e887062d",
+          "url": "https://luckybunny.fun/page/terms-conditions/www.luckybunny.fun",
           "finalUrl": "https://luckybunny.fun/404/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "lucky-bunny-discovered-4d190256ab04",
+          "discoveredFrom": "lucky-bunny-discovered-1356e79f36af",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
@@ -364,28 +368,28 @@
       "slug": "yay-casino",
       "name": "YAY Casino",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-09-29T06:33:45.399Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -393,40 +397,40 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -436,7 +440,7 @@
           "id": "yay-daily",
           "url": "https://www.yaycasino.com/promotions/promo/online-casino-daily-login-bonus",
           "finalUrl": "https://www.yaycasino.com/promotions/promo/online-casino-daily-login-bonus",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "offer_or_rewards",
           "discoveredFrom": null,
           "depth": 0,
@@ -456,7 +460,7 @@
           "id": "yay-redemption-guide",
           "url": "https://www.yaycasino.com/blog/how-to-redeem-your-sweeps-coins-at-yay-casino-2026-guide/",
           "finalUrl": "https://www.yaycasino.com/blog/how-to-redeem-your-sweeps-coins-at-yay-casino-2026-guide/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -476,7 +480,7 @@
           "id": "yay-rules",
           "url": "https://www.yaycasino.com/api/Document/ContentPage/sweeps-rules.pdf",
           "finalUrl": "https://www.yaycasino.com/api/Document/ContentPage/sweeps-rules.pdf",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "terms_or_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -496,7 +500,7 @@
           "id": "yay-signup",
           "url": "https://www.yaycasino.com/promotions/promo/social-casino-sign-up-promotion",
           "finalUrl": "https://www.yaycasino.com/promotions/promo/social-casino-sign-up-promotion",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": "yay-promotions",
           "depth": 0,
@@ -516,7 +520,7 @@
           "id": "yay-casino-discovered-0254fb308823",
           "url": "https://www.yaycasino.com/blog/tag/howtoredeemsweepscoins/",
           "finalUrl": "https://www.yaycasino.com/blog/tag/howtoredeemsweepscoins/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "yay-redemption-guide",
           "depth": 1,
@@ -542,28 +546,28 @@
       "slug": "dorados",
       "name": "Dorados",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
         },
         "daily": {
           "label": "Recurring daily reward",
-          "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "observed",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Some previously supporting sources were not reconfirmed."
+          "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -571,40 +575,40 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "timing": {
           "label": "Published redemption timing and methods",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "partial",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Some previously supporting sources were not reconfirmed."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         }
@@ -614,7 +618,7 @@
           "id": "dorados-home",
           "url": "https://dorados.com/en",
           "finalUrl": "https://dorados.com/en/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -631,14 +635,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "2053b1ca17aca32c4299adb0cc77c5991a25c803d7369d8d8e0b3b79bd19095e",
+          "textHash": "a558ca6313f635fe5b63f9060710b7fc5115e758e6ade246eeb3e5f0a6be107e",
           "extractor": "deterministic"
         },
         {
           "id": "dorados-rules",
           "url": "https://www.dorados.com/en/sweepstakes-rules",
           "finalUrl": "https://dorados.com/en/sweepstakes-rules",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "terms_or_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -662,7 +666,7 @@
           "id": "dorados-welcome",
           "url": "https://dorados.com/en/help-centre/bonuses-and-promotions/is-there-a-welcome-offer-for-new-players",
           "finalUrl": "https://dorados.com/en/help-centre/bonuses-and-promotions/is-there-a-welcome-offer-for-new-players",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "offer_or_rewards",
           "discoveredFrom": null,
           "depth": 0,
@@ -683,10 +687,10 @@
           "extractor": "deterministic"
         },
         {
-          "id": "dorados-discovered-b5854f95741c",
-          "url": "https://dorados.com/en/sweepstakes-rules",
-          "finalUrl": "https://dorados.com/en/sweepstakes-rules",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "dorados-discovered-cf8916f60ec5",
+          "url": "https://dorados.com/en/help-centre",
+          "finalUrl": "https://dorados.com/en/help-centre",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "dorados-home",
           "depth": 1,
@@ -703,16 +707,16 @@
               "status": "ok"
             }
           ],
-          "textHash": "86d482d73d9ceb76d71e09a0d2e1699ecc5322280896a61ff03319e4ef0b0ba5",
+          "textHash": "6deb5406cb6147ec1902f86d764851ac971a846dc7bd29ceb6c95be7821058d0",
           "extractor": "deterministic"
         },
         {
-          "id": "dorados-discovered-cd1a748b1ca1",
-          "url": "https://dorados.com/en/help-centre/general-information/restricted_states",
-          "finalUrl": "https://dorados.com/en/help-centre/general-information/restricted_states",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "dorados-discovered-636cd8be2cc2",
+          "url": "https://dorados.com/en/help-centre/redemptions",
+          "finalUrl": "https://dorados.com/en/help-centre/redemptions",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "dorados-discovered-ba5d27d68b61",
+          "discoveredFrom": "dorados-discovered-cf8916f60ec5",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
@@ -727,17 +731,17 @@
               "status": "ok"
             }
           ],
-          "textHash": "9d589636f3f08b9b311bd6277ee1f74d20a7014148cb7db63a00b4f774bd7a80",
+          "textHash": "f185ff4ca4279418f59a7ea3eaf68d2d5538a4f2eeebf90865404188c87b0db8",
           "extractor": "deterministic"
         },
         {
-          "id": "dorados-discovered-ba5d27d68b61",
-          "url": "https://dorados.com/en/redemption",
-          "finalUrl": "https://dorados.com/en/redemption",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "dorados-discovered-5be3930ba532",
+          "url": "https://dorados.com/en/help-centre/bonuses-and-promotions/where-can-i-find-information-on-available-reward-offers",
+          "finalUrl": "https://dorados.com/en/help-centre/bonuses-and-promotions/where-can-i-find-information-on-available-reward-offers",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "dorados-home",
-          "depth": 1,
+          "discoveredFrom": "dorados-discovered-8ea1b3993358",
+          "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
           "provider": "firecrawl",
@@ -751,7 +755,7 @@
               "status": "ok"
             }
           ],
-          "textHash": "9255451390861f97254257497450ee12037be7e31ab483a9c432d39bcc981a7a",
+          "textHash": "b013a3adb3449149efb5f2dbc3f33cbda922d7057724f94bb2e000252c0ed2d3",
           "extractor": "deterministic"
         }
       ]
@@ -760,36 +764,36 @@
       "slug": "zonko",
       "name": "Zonko",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "purchase": {
           "label": "Public purchase packages",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "partial",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Some previously supporting sources were not reconfirmed."
         },
         "playthrough": {
           "label": "Playthrough",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-09-22T06:30:55.816Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -797,7 +801,7 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-26T13:00:19.015Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -805,24 +809,24 @@
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -832,7 +836,7 @@
           "id": "zonko-daily",
           "url": "https://www.zonko.com/promotions/daily-bonus/",
           "finalUrl": "https://www.zonko.com/promotions/daily-bonus/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -857,7 +861,7 @@
           "id": "zonko-home",
           "url": "https://www.zonko.com/",
           "finalUrl": "https://www.zonko.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -875,14 +879,14 @@
               "error": "unsafe_source_url"
             }
           ],
-          "textHash": "415659e3841d9ea73fcae23ddf22fa178765c7972d01f7790117abeae643f904",
+          "textHash": "99b10420671426bef327ec9d08558420124c34166418ad868d8cbdd740c50ae8",
           "extractor": "deterministic"
         },
         {
           "id": "zonko-notice",
           "url": "https://www.zonko.com/help/faq/",
           "finalUrl": "https://www.zonko.com/help/faq/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "support_or_availability",
           "discoveredFrom": null,
           "depth": 0,
@@ -902,7 +906,7 @@
           "id": "zonko-promotions",
           "url": "https://www.zonko.com/promotions/",
           "finalUrl": "https://www.zonko.com/promotions/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -924,10 +928,30 @@
           "extractor": "deterministic"
         },
         {
-          "id": "zonko-discovered-a9d11ce69727",
-          "url": "https://www.zonko.com/promotions/missions/",
-          "finalUrl": "https://www.zonko.com/promotions/missions/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "zonko-discovered-733896d820fe",
+          "url": "https://www.zonko.com/promotions/welcome-bonus/",
+          "finalUrl": "https://www.zonko.com/promotions/welcome-bonus/",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "purpose": "discovered_terms_or_offer",
+          "discoveredFrom": "zonko-discovered-10638c9188f4",
+          "depth": 2,
+          "offerCoverage": "not_established_by_readability",
+          "status": "ok",
+          "provider": "direct",
+          "attempts": [
+            {
+              "provider": "direct",
+              "status": "ok"
+            }
+          ],
+          "textHash": "6a4e3fde147526010c789834cd29b51e120416436e528e95575a258c7ce757fa",
+          "extractor": "deterministic"
+        },
+        {
+          "id": "zonko-discovered-b33bee07e985",
+          "url": "https://www.zonko.com/promotions/power%20boost/",
+          "finalUrl": "https://www.zonko.com/promotions/power%20boost/",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "zonko-discovered-10638c9188f4",
           "depth": 2,
@@ -945,55 +969,27 @@
               "error": "unsafe_source_url"
             }
           ],
-          "textHash": "dbd95ecd164539b7fd9dad84e7359232a23a65bc466c54b79b992319eab7e2c0",
+          "textHash": "ae40ebb29f3162b06dc154b29cc182db675fd7f3f57ebe34300586bb765251d6",
           "extractor": "deterministic"
         },
         {
-          "id": "zonko-discovered-f60fe24c5bfe",
-          "url": "https://www.zonko.com/promotions/store/",
-          "finalUrl": "https://www.zonko.com/promotions/store/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "zonko-discovered-206d050aa65a",
+          "url": "https://www.zonko.com/promotions/refer-a-friend/",
+          "finalUrl": "https://www.zonko.com/promotions/refer-a-friend/",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "zonko-promotions",
           "depth": 1,
           "offerCoverage": "not_established_by_readability",
-          "status": "failed",
-          "provider": null,
-          "attempts": [
-            {
-              "provider": "direct",
-              "status": "http_error"
-            },
-            {
-              "provider": "firecrawl",
-              "status": "error",
-              "error": "unsafe_source_url"
-            }
-          ]
-        },
-        {
-          "id": "zonko-discovered-4dd603fd9c13",
-          "url": "https://www.zonko.com/promotions/bonus-boost/",
-          "finalUrl": "https://www.zonko.com/promotions/bonus-boost/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "zonko-discovered-10638c9188f4",
-          "depth": 2,
-          "offerCoverage": "not_established_by_readability",
           "status": "ok",
           "provider": "direct",
           "attempts": [
             {
               "provider": "direct",
               "status": "ok"
-            },
-            {
-              "provider": "firecrawl",
-              "status": "error",
-              "error": "unsafe_source_url"
             }
           ],
-          "textHash": "aa1a24ad75d1f9c82b6a830e5c8352153471a699364c7183521f55fc57ebf817",
+          "textHash": "54a5d6cea30963485bba3405956a42c7b6df9a30ed74bb0d4e8d51d7299fda4d",
           "extractor": "deterministic"
         }
       ]
@@ -1002,28 +998,28 @@
       "slug": "chumba",
       "name": "Chumba Casino",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -1031,40 +1027,40 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-11-10T14:53:16.543Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
         },
         "timing": {
           "label": "Published redemption timing and methods",
-          "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "observed",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Some previously supporting sources were not reconfirmed."
+          "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -1074,7 +1070,7 @@
           "id": "chumba-home",
           "url": "https://www.chumbacasino.com/",
           "finalUrl": "https://www.chumbacasino.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -1095,14 +1091,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "a7fb7638dca7c3b585d7650e66e3bf46028f49129ab91e8a8509f64a816412ed",
+          "textHash": "edc32283a2d1ff5930d739b3a1e458865b3cf193810930fc440606ab67f09789",
           "extractor": "deterministic"
         },
         {
           "id": "chumba-promotions",
           "url": "https://www.chumbacasino.com/promotions",
           "finalUrl": "https://www.chumbacasino.com/promotions",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -1126,7 +1122,7 @@
           "id": "chumba-redeem",
           "url": "https://help.chumbacasino.com/article/What-you-need-to-know-to-redeem-your-prize",
           "finalUrl": "https://help.chumbacasino.com/article/What-you-need-to-know-to-redeem-your-prize",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -1147,10 +1143,10 @@
           "extractor": "deterministic"
         },
         {
-          "id": "chumba-discovered-6a2f5d616ef5",
-          "url": "https://www.chumbacasino.com/promotions/quests",
-          "finalUrl": "https://www.chumbacasino.com/promotions/quests",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "chumba-discovered-3e104c64d009",
+          "url": "https://www.chumbacasino.com/promotions/slot-masters",
+          "finalUrl": "https://www.chumbacasino.com/promotions/slot-masters",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "chumba-home",
           "depth": 1,
@@ -1167,14 +1163,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "96a1272b956f38cdc287736cf215513e95aa290ecf73384d13bd060d90fb507d",
+          "textHash": "28a98eca9ab1be04c69deaf9d78a5433841d332233bbc27b5ef5fedebe490698",
           "extractor": "deterministic"
         },
         {
-          "id": "chumba-discovered-ef419f3f52a6",
-          "url": "https://www.chumbacasino.com/promotions/daily-jackpots",
-          "finalUrl": "https://www.chumbacasino.com/promotions/daily-jackpots",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "chumba-discovered-735c772259c1",
+          "url": "https://www.chumbacasino.com/promotions/chests",
+          "finalUrl": "https://www.chumbacasino.com/promotions/chests",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "chumba-home",
           "depth": 1,
@@ -1191,17 +1187,17 @@
               "status": "ok"
             }
           ],
-          "textHash": "2026634807857b92b6ad85fcd06709ed5919af969fbb45ef4c24329b32db8a77",
+          "textHash": "4fa498d8e394799c1b4c2560719febcc24e0ff82b86af7bba66219a31333e7d6",
           "extractor": "deterministic"
         },
         {
-          "id": "chumba-discovered-66d4f82d7285",
-          "url": "https://help.chumbacasino.com/article/CHU-Can-I-play-for-free-How-can-I-get-free-Sweeps-Coins-Birthday-Gifts-or-Promotional-Offers",
+          "id": "chumba-discovered-dd0e33c56806",
+          "url": "https://help.chumbacasino.com/vforcesite/articles/Knowledge/CHU-Can-I-play-for-free-How-can-I-get-free-Sweeps-Coins-Birthday-Gifts-or-Promotional-Offers",
           "finalUrl": "https://help.chumbacasino.com/article/CHU-Can-I-play-for-free-How-can-I-get-free-Sweeps-Coins-Birthday-Gifts-or-Promotional-Offers",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "chumba-discovered-dd0e33c56806",
-          "depth": 2,
+          "discoveredFrom": "chumba-redeem",
+          "depth": 1,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
           "provider": "firecrawl",
@@ -1224,28 +1220,28 @@
       "slug": "pulsz",
       "name": "Pulsz",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -1253,7 +1249,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -1261,34 +1257,34 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
         },
         "timing": {
           "label": "Published redemption timing and methods",
-          "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "observed",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Some previously supporting sources were not reconfirmed."
+          "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "partial",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Some previously supporting sources were not reconfirmed."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "partial",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Some previously supporting sources were not reconfirmed."
         }
       },
       "sources": [
@@ -1296,7 +1292,7 @@
           "id": "pulsz-bank",
           "url": "https://support.pulsz.com/hc/en-us/articles/24820788909457-How-do-I-redeem-using-Online-Banking",
           "finalUrl": "https://support.pulsz.com/hc/en-us/articles/24820788909457-How-do-I-redeem-using-Online-Banking",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -1320,7 +1316,7 @@
           "id": "pulsz-home",
           "url": "https://www.pulsz.com/",
           "finalUrl": "https://www.pulsz.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -1344,7 +1340,7 @@
           "id": "pulsz-terms",
           "url": "https://www.pulsz.com/terms-of-use",
           "finalUrl": "https://www.pulsz.com/terms-of-use",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "terms_or_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -1365,10 +1361,10 @@
           "extractor": "deterministic"
         },
         {
-          "id": "pulsz-discovered-828c62f1af58",
-          "url": "https://support.pulsz.com/hc/en-us/categories/8595657939473-Redemption",
-          "finalUrl": "https://support.pulsz.com/hc/en-us/categories/8595657939473-Redemption",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "pulsz-discovered-8d279cfd7f4b",
+          "url": "https://support.pulsz.com/hc/en-us/categories/360003307898-Promotions",
+          "finalUrl": "https://support.pulsz.com/hc/en-us/categories/360003307898-Promotions",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "pulsz-bank",
           "depth": 1,
@@ -1385,16 +1381,16 @@
               "status": "ok"
             }
           ],
-          "textHash": "284b6df9982161524a909134145ab738402c0ac4d4358645205c8929ec85922a",
+          "textHash": "0c1ba93ca830e73145d2668377b68e7d33d4e23c3c29db167ebe1f20c9c56fc0",
           "extractor": "deterministic"
         },
         {
-          "id": "pulsz-discovered-a1ad182f0f09",
-          "url": "https://www.pulsz.com/terms-of-use?back=%2Fhome",
-          "finalUrl": "https://www.pulsz.com/terms-of-use?back=%2Fhome",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "pulsz-discovered-b21a14cc2a4f",
+          "url": "https://support.pulsz.com/hc/en-us/sections/21063366152977-Redeem",
+          "finalUrl": "https://support.pulsz.com/hc/en-us/sections/21063366152977-Redeem",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "pulsz-terms",
+          "discoveredFrom": "pulsz-bank",
           "depth": 1,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
@@ -1409,14 +1405,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "3b31947d03b7c8f5454a3a5abd90473ff2dae99deae24fb93951990e02357e82",
+          "textHash": "26ff711905e6692d0a67f2bc946b405b3961e27741a8b97eb4704d38fcb5ac1b",
           "extractor": "deterministic"
         },
         {
-          "id": "pulsz-discovered-25bc09b66a71",
-          "url": "https://support.pulsz.com/hc/en-us/articles/360017893438-When-does-my-account-get-credited-for-the-Invite-a-Friend-promotion",
-          "finalUrl": "https://support.pulsz.com/hc/en-us/articles/360017893438-When-does-my-account-get-credited-for-the-Invite-a-Friend-promotion",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "pulsz-discovered-ab264ede9b05",
+          "url": "https://support.pulsz.com/hc/en-us/articles/20867357059857-I-haven-t-received-any-promotional-emails",
+          "finalUrl": "https://support.pulsz.com/hc/en-us/articles/20867357059857-I-haven-t-received-any-promotional-emails",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "pulsz-discovered-8d279cfd7f4b",
           "depth": 2,
@@ -1433,7 +1429,7 @@
               "status": "ok"
             }
           ],
-          "textHash": "fe66b20eba6f98b2b19594a0ff54617b0261807bc8fce54c43d3e48fa0fd75b6",
+          "textHash": "1998c714c73d5afa3caff5a1b410038aed8f89f64bcf120e52d9c84c2b71d967",
           "extractor": "deterministic"
         }
       ]
@@ -1442,12 +1438,12 @@
       "slug": "stake-us",
       "name": "Stake.us",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -1455,15 +1451,15 @@
         "daily": {
           "label": "Recurring daily reward",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-09-24T06:31:53.431Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -1471,40 +1467,40 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         }
@@ -1514,7 +1510,7 @@
           "id": "stake-home",
           "url": "https://stake.us/",
           "finalUrl": "https://stake.us/?modal=euServiceUpdate",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -1538,7 +1534,7 @@
           "id": "stake-redeem",
           "url": "https://help.stake.us/en/articles/6453222-redeeming-rewards",
           "finalUrl": "https://help.stake.us/en/articles/6453222-redeeming-rewards",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -1558,7 +1554,7 @@
           "id": "stake-rollover",
           "url": "https://help.stake.us/en/articles/6465093-redemption-progress",
           "finalUrl": "https://help.stake.us/en/articles/6465093-redemption-progress",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "terms_or_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -1578,7 +1574,7 @@
           "id": "stake-terms",
           "url": "https://stake.us/policies/terms",
           "finalUrl": "https://stake.us/policies/terms",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "terms_or_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -1599,12 +1595,12 @@
           "extractor": "deterministic"
         },
         {
-          "id": "stake-us-discovered-8d77efcf2a45",
-          "url": "https://stake.us/policies/terms?name=Paydeck&modal=user",
-          "finalUrl": "https://stake.us/policies/terms?name=Paydeck&modal=user",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "stake-us-discovered-9006c18a94d5",
+          "url": "https://stake.us/policies/terms?name=Grannieseven&modal=user",
+          "finalUrl": "https://stake.us/policies/terms?name=Grannieseven&modal=user",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "stake-us-discovered-14d6f2ec7427",
+          "discoveredFrom": "stake-us-discovered-28dddf97ac62",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
@@ -1623,12 +1619,12 @@
           "extractor": "deterministic"
         },
         {
-          "id": "stake-us-discovered-8e1f74a99cd3",
-          "url": "https://stake.us/policies/terms?name=Kinzer43&modal=user",
-          "finalUrl": "https://stake.us/policies/terms?name=Kinzer43&modal=user",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "stake-us-discovered-905319c0ad69",
+          "url": "https://stake.us/policies/terms?name=Zimmy1212&modal=user",
+          "finalUrl": "https://stake.us/policies/terms?name=Zimmy1212&modal=user",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "stake-us-discovered-4e7f0aa87fe2",
+          "discoveredFrom": "stake-us-discovered-5b6506f05953",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
@@ -1647,12 +1643,12 @@
           "extractor": "deterministic"
         },
         {
-          "id": "stake-us-discovered-8e3fffde8e8c",
-          "url": "https://stake.us/policies/terms?name=heroinbb&modal=user",
-          "finalUrl": "https://stake.us/policies/terms?name=heroinbb&modal=user",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "stake-us-discovered-90716f476bbe",
+          "url": "https://stake.us/policies/terms?name=KingAsmodeus&modal=user",
+          "finalUrl": "https://stake.us/policies/terms?name=KingAsmodeus&modal=user",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "stake-us-discovered-c083aee6c49d",
+          "discoveredFrom": "stake-us-discovered-85accc1a5864",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
@@ -1676,36 +1672,36 @@
       "slug": "wow-vegas",
       "name": "WOW Vegas",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Some previously supporting sources were not reconfirmed."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -1713,32 +1709,32 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
-          "status": "partial",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "observed",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Some previously supporting sources were not reconfirmed."
+          "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -1748,7 +1744,7 @@
           "id": "wow-free-sc",
           "url": "https://help.wowvegas.com/en/articles/11969957-how-can-i-earn-free-sc-on-wow-vegas",
           "finalUrl": "https://help.wowvegas.com/en/articles/11969957-how-can-i-earn-free-sc-on-wow-vegas",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -1768,7 +1764,7 @@
           "id": "wow-promo",
           "url": "https://www.wowvegas.com/promo-code",
           "finalUrl": "https://www.wowvegas.com/promo-code",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "offer_or_rewards",
           "discoveredFrom": null,
           "depth": 0,
@@ -1788,7 +1784,7 @@
           "id": "wow-promotions",
           "url": "https://www.wowvegas.com/promotions",
           "finalUrl": "https://www.wowvegas.com/login?redirect=/promotions",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -1810,7 +1806,7 @@
           "id": "wow-redeem",
           "url": "https://help.wowvegas.com/en/articles/10676686-how-do-i-redeem",
           "finalUrl": "https://help.wowvegas.com/en/articles/10676686-how-do-i-redeem",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -1830,7 +1826,7 @@
           "id": "wow-redemption-time",
           "url": "https://help.wowvegas.com/en/articles/10676690-how-long-does-a-redemption-take",
           "finalUrl": "https://help.wowvegas.com/en/articles/10676690-how-long-does-a-redemption-take",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_time",
           "discoveredFrom": null,
           "depth": 0,
@@ -1847,33 +1843,13 @@
           "extractor": "deterministic"
         },
         {
-          "id": "wow-vegas-discovered-cf8d915ff40b",
-          "url": "https://help.wowvegas.com/en/articles/10676737-why-didn-t-i-receive-my-wow-vegas-bonus-or-free-spins",
-          "finalUrl": "https://help.wowvegas.com/en/articles/10676737-why-didn-t-i-receive-my-wow-vegas-bonus-or-free-spins",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "wow-vegas-discovered-e7811b1271fc",
+          "url": "https://help.wowvegas.com/en/articles/10676729-i-was-referred-and-never-got-the-bonus",
+          "finalUrl": "https://help.wowvegas.com/en/articles/10676729-i-was-referred-and-never-got-the-bonus",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "wow-vegas-discovered-7b945c1285ad",
           "depth": 2,
-          "offerCoverage": "not_established_by_readability",
-          "status": "ok",
-          "provider": "direct",
-          "attempts": [
-            {
-              "provider": "direct",
-              "status": "ok"
-            }
-          ],
-          "textHash": "c9ad79a76f6f0c8977c60b0c83ebebf6abd06e9253d60131a8a0d5fc1da3d1dd",
-          "extractor": "deterministic"
-        },
-        {
-          "id": "wow-vegas-discovered-7b945c1285ad",
-          "url": "https://help.wowvegas.com/en/collections/10537261-promotions",
-          "finalUrl": "https://help.wowvegas.com/en/collections/10537261-promotions",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "wow-signup",
-          "depth": 1,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
           "provider": "firecrawl",
@@ -1887,14 +1863,38 @@
               "status": "ok"
             }
           ],
-          "textHash": "8f42c268f785206085ddd011be2f113d5b58de35c62d6188e868d848e9ea3f4a",
+          "textHash": "e5533147a399452a706881f066b1a45346d02b6fba31faa32fee1e85deb8b85d",
           "extractor": "deterministic"
         },
         {
-          "id": "wow-vegas-discovered-88bc1709c0d7",
-          "url": "https://help.wowvegas.com/en/articles/10676737-how-do-bonuses-and-promotions-work-on-wow-vegas",
-          "finalUrl": "https://help.wowvegas.com/en/articles/10676737-why-didn-t-i-receive-my-wow-vegas-bonus-or-free-spins",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "wow-vegas-discovered-09db6204b1c4",
+          "url": "https://help.wowvegas.com/en/articles/10676726-how-does-the-daily-email-competition-work",
+          "finalUrl": "https://help.wowvegas.com/en/articles/10676726-how-does-the-daily-email-competition-work",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "purpose": "discovered_terms_or_offer",
+          "discoveredFrom": "wow-vegas-discovered-7b945c1285ad",
+          "depth": 2,
+          "offerCoverage": "not_established_by_readability",
+          "status": "ok",
+          "provider": "firecrawl",
+          "attempts": [
+            {
+              "provider": "direct",
+              "status": "ok"
+            },
+            {
+              "provider": "firecrawl",
+              "status": "ok"
+            }
+          ],
+          "textHash": "060fb15a2cfe2b890d4e9c7e27b12c50ffa416b3913b7f3956aec008d3e0de7c",
+          "extractor": "deterministic"
+        },
+        {
+          "id": "wow-vegas-discovered-1ee192369f64",
+          "url": "https://help.wowvegas.com/en/articles/12088063-how-can-i-ensure-i-don-t-miss-out-on-wow-vegas-free-spins-promotions",
+          "finalUrl": "https://help.wowvegas.com/en/articles/12088063-how-can-i-ensure-i-don-t-miss-out-on-wow-vegas-free-spins-promotions",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "wow-vegas-discovered-7b945c1285ad",
           "depth": 2,
@@ -1907,7 +1907,7 @@
               "status": "ok"
             }
           ],
-          "textHash": "c9ad79a76f6f0c8977c60b0c83ebebf6abd06e9253d60131a8a0d5fc1da3d1dd",
+          "textHash": "62b94cd3e6eb8699956078f878e1fb7bd9dd605ad109133492d35251025c25a3",
           "extractor": "deterministic"
         }
       ]
@@ -1916,28 +1916,28 @@
       "slug": "mcluck",
       "name": "McLuck",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
-          "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-27T13:14:59.155Z",
+          "status": "partial",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Previous evidence retained; not confirmed in this run."
+          "note": "Some previously supporting sources were not reconfirmed."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-24T13:51:23.987Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -1945,7 +1945,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -1953,32 +1953,32 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -1988,7 +1988,7 @@
           "id": "mcluck-home",
           "url": "https://www.mcluck.com/",
           "finalUrl": "https://www.mcluck.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -2012,7 +2012,7 @@
           "id": "mcluck-promotions",
           "url": "https://www.mcluck.com/promotions",
           "finalUrl": "https://www.mcluck.com/promotions",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "promotions_index",
           "discoveredFrom": "mcluck-home",
           "depth": 0,
@@ -2036,7 +2036,7 @@
           "id": "mcluck-redemption-minimum",
           "url": "https://blog.mcluck.com/faq/minimum-redemption-amount/",
           "finalUrl": "https://blog.mcluck.com/faq/minimum-redemption-amount/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_minimum",
           "discoveredFrom": null,
           "depth": 0,
@@ -2060,7 +2060,7 @@
           "id": "mcluck-redemption-time",
           "url": "https://blog.mcluck.com/faq/mcluck-redemption-times/",
           "finalUrl": "https://blog.mcluck.com/faq/mcluck-redemption-times/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_time",
           "discoveredFrom": null,
           "depth": 0,
@@ -2081,12 +2081,12 @@
           "extractor": "deterministic"
         },
         {
-          "id": "mcluck-discovered-50a47ce55aaa",
-          "url": "https://support.mcluck.com/hc/en-us/articles/40624204511005-How-do-I-claim-a-promo-or-referral-code",
-          "finalUrl": "https://support.mcluck.com/hc/en-us/articles/40624204511005-How-do-I-claim-a-promo-or-referral-code",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "mcluck-discovered-4539e79e9f58",
+          "url": "https://blog.mcluck.com/promo-codes/mcluck-promo-code-2024/",
+          "finalUrl": "https://blog.mcluck.com/promo-codes/mcluck-promo-code-2024/",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "mcluck-discovered-c6799431a720",
+          "discoveredFrom": "mcluck-discovered-dd952fd89682",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
@@ -2101,40 +2101,42 @@
               "status": "ok"
             }
           ],
-          "textHash": "25eeafe61533b6507ea534203eb9dca1e1ccc01865bc4fedea0fa2adbdc1d58c",
+          "textHash": "de9ef7ddf19944582c5ff7b772d798c6a46b8835b82a63fe6d8519a7718a21e7",
           "extractor": "deterministic"
         },
         {
-          "id": "mcluck-discovered-b8854618f8e1",
-          "url": "https://www.mcluck.com/promotions/social-media",
-          "finalUrl": "https://www.mcluck.com/login?from=%2Fpromotions%2Fsocial-media",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "mcluck-discovered-0dcedd26d379",
+          "url": "https://www.mcluck.com/promotions/mcjackpot",
+          "finalUrl": "https://www.mcluck.com/promotions/jackpot",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "purpose": "discovered_terms_or_offer",
+          "discoveredFrom": "mcluck-home",
+          "depth": 1,
+          "offerCoverage": "not_established_by_readability",
+          "status": "ok",
+          "provider": "firecrawl",
+          "attempts": [
+            {
+              "provider": "direct",
+              "status": "blocked"
+            },
+            {
+              "provider": "firecrawl",
+              "status": "ok"
+            }
+          ],
+          "textHash": "2379cdc6c71a76cc01713be9616f60abd1da17701b61b3114b20b2438e5f2910",
+          "extractor": "deterministic"
+        },
+        {
+          "id": "mcluck-discovered-bb4d4f518500",
+          "url": "https://www.mcluck.com/promotions/jackpot",
+          "finalUrl": "https://www.mcluck.com/promotions/jackpot",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "mcluck-promotions",
           "depth": 1,
           "offerCoverage": "not_established_by_readability",
-          "status": "login_required",
-          "provider": null,
-          "attempts": [
-            {
-              "provider": "direct",
-              "status": "blocked"
-            },
-            {
-              "provider": "firecrawl",
-              "status": "login_required"
-            }
-          ]
-        },
-        {
-          "id": "mcluck-discovered-3baaa9703821",
-          "url": "https://support.mcluck.com/hc/en-us/articles/9182773849885-How-do-I-claim-my-McLuck-welcome-reward",
-          "finalUrl": "https://support.mcluck.com/hc/en-us/articles/9182773849885-How-do-I-claim-my-McLuck-welcome-reward",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "mcluck-discovered-aa114757403a",
-          "depth": 2,
-          "offerCoverage": "not_established_by_readability",
           "status": "ok",
           "provider": "firecrawl",
           "attempts": [
@@ -2147,7 +2149,7 @@
               "status": "ok"
             }
           ],
-          "textHash": "e4297e05c06c2d4af79d0ae10eb76b2351fcf278175d3ee9d8ea92f584058e49",
+          "textHash": "bc159f57ca624da53c2f39c4c70c863fcd04c1c5c6285e6a81cfedbea818c217",
           "extractor": "deterministic"
         }
       ]
@@ -2156,20 +2158,20 @@
       "slug": "sweetsweeps",
       "name": "SweetSweeps",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2177,7 +2179,7 @@
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2185,7 +2187,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2193,7 +2195,7 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2201,7 +2203,7 @@
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2209,16 +2211,16 @@
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -2228,7 +2230,7 @@
           "id": "sweetsweeps-home",
           "url": "https://sweetsweeps.com/",
           "finalUrl": "https://sweetsweeps.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -2252,7 +2254,7 @@
           "id": "sweetsweeps-terms",
           "url": "https://sweetsweeps.com/page/terms-and-conditions",
           "finalUrl": "https://sweetsweeps.com/page/terms-and-conditions",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "terms_or_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -2278,69 +2280,69 @@
       "slug": "spree",
       "name": "Spree",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "playthrough": {
           "label": "Playthrough",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -2350,7 +2352,7 @@
           "id": "spree-home",
           "url": "https://spree.com/",
           "finalUrl": "https://spree.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "homepage",
           "discoveredFrom": null,
           "depth": 0,
@@ -2370,7 +2372,7 @@
           "id": "spree-rules",
           "url": "https://spree.com/sweepstakes-rules",
           "finalUrl": "https://spree.com/sweepstakes-rules",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "terms_or_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -2390,7 +2392,7 @@
           "id": "spree-discovered-bc70eeab874b",
           "url": "https://spree.com/blog/guides/how-to-earn-and-redeem-spree-coins",
           "finalUrl": "https://spree.com/blog/guides/how-to-earn-and-redeem-spree-coins",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "spree-home",
           "depth": 1,
@@ -2412,12 +2414,12 @@
       "slug": "crown-coins",
       "name": "Crown Coins",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2425,15 +2427,15 @@
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-27T13:14:59.155Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -2441,7 +2443,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2449,23 +2451,23 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
         },
         "timing": {
           "label": "Published redemption timing and methods",
-          "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "status": "partial",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
-          "note": "Operator source passages, not independently verified outcomes."
+          "note": "Some previously supporting sources were not reconfirmed."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-22T13:59:04.138Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -2473,8 +2475,8 @@
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -2484,7 +2486,7 @@
           "id": "crown-daily",
           "url": "https://help.crowncoinscasino.com/en/articles/9183348-how-to-check-my-daily-bonus-status",
           "finalUrl": "https://help.crowncoinscasino.com/en/articles/9183348-how-do-i-check-my-daily-bonus-status",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "offer_or_rewards",
           "discoveredFrom": null,
           "depth": 0,
@@ -2502,14 +2504,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "b7fb118a2df3b8ff7e8ad2a3d1eb22cd009c5c4203b907cdd118385a80894708",
+          "textHash": "989ed251d5ac372240fbd5e5e6b83fad42e2feda4964e9a5e1369863cfc2a84d",
           "extractor": "deterministic"
         },
         {
           "id": "crown-faq",
           "url": "https://help.crowncoinscasino.com/en/articles/11835859-redemption-faqs",
           "finalUrl": "https://help.crowncoinscasino.com/en/articles/11835859-redemption-faqs",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "support_or_availability",
           "discoveredFrom": null,
           "depth": 0,
@@ -2522,14 +2524,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "a765fa9018c8806be95c2e165946744cac3b2b42de2f063baefcba543a0a9676",
+          "textHash": "be398e26609deeb97869a77690a75cceb67ca66849ba9647ac2767727017053c",
           "extractor": "deterministic"
         },
         {
           "id": "crown-prize-help",
           "url": "https://help.crowncoinscasino.com/en/articles/12076052-how-do-i-redeem-my-winnings-on-crowncoins-and-address-common-redemption-issues",
           "finalUrl": "https://help.crowncoinscasino.com/en/articles/12076052-how-do-i-redeem-my-winnings-on-crowncoins-and-address-common-redemption-issues",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "support_or_availability",
           "discoveredFrom": null,
           "depth": 0,
@@ -2549,7 +2551,7 @@
           "id": "crown-signup",
           "url": "https://help.crowncoinscasino.com/en/articles/9183356-is-there-a-welcome-bonus-available-when-signing-up",
           "finalUrl": "https://help.crowncoinscasino.com/en/articles/9183356-is-there-a-welcome-bonus-available-when-signing-up",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "offer_or_rewards",
           "discoveredFrom": null,
           "depth": 0,
@@ -2566,63 +2568,78 @@
           "extractor": "deterministic"
         },
         {
-          "id": "crown-coins-discovered-493945166cb0",
-          "url": "https://help.crowncoinscasino.com/en/articles/19268559-why-can-t-i-redeem-all-my-sweeps-coins",
-          "finalUrl": "https://help.crowncoinscasino.com/en/articles/19268559-why-can-t-i-redeem-all-my-sweeps-coins",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "crown-coins-discovered-09e0d1e5f549",
+          "url": "https://help.crowncoinscasino.com/en/articles/11827770-redemption-through-prepaid-virtual-card",
+          "finalUrl": "https://help.crowncoinscasino.com/en/articles/11827770-redeeming-to-a-prepaid-virtual-card",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "crown-coins-discovered-f828db1f1cff",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
-          "provider": "direct",
+          "provider": "firecrawl",
           "attempts": [
             {
               "provider": "direct",
+              "status": "error",
+              "error": "unsafe_source_url"
+            },
+            {
+              "provider": "firecrawl",
               "status": "ok"
             }
           ],
-          "textHash": "7453e797a517358174aaa3baa9ae526eeb1b824a6b41aba3e63b313be1ecba55",
+          "textHash": "942769d6779d593c081d22c9b71bcb527ddde09ef61b5a9ac1034bbc972cb5fd",
           "extractor": "deterministic"
         },
         {
-          "id": "crown-coins-discovered-07776cda74e3",
-          "url": "https://help.crowncoinscasino.com/en/articles/15932677-what-are-dynasty-bonuses-and-how-do-they-work",
-          "finalUrl": "https://help.crowncoinscasino.com/en/articles/15932677-what-are-dynasty-bonuses-and-how-do-they-work",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "crown-coins-discovered-4938fa748667",
+          "url": "https://help.crowncoinscasino.com/en/articles/15589835-how-to-add-prepaid-card-redeem-to-apple-or-google-wallet",
+          "finalUrl": "https://help.crowncoinscasino.com/en/articles/15589835-how-do-i-add-my-prepaid-redemption-card-to-apple-wallet-or-google-wallet",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
-          "discoveredFrom": "crown-coins-discovered-ac2f6d82116c",
+          "discoveredFrom": "crown-coins-discovered-f828db1f1cff",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
-          "provider": "direct",
+          "provider": "firecrawl",
           "attempts": [
             {
               "provider": "direct",
+              "status": "error",
+              "error": "unsafe_source_url"
+            },
+            {
+              "provider": "firecrawl",
               "status": "ok"
             }
           ],
-          "textHash": "e0eba4a10214afd2e0c7cc0d43bb82392de4ab00ef87d45dfca824397c9fa0d8",
+          "textHash": "7f459c1f231dae4ca7639827e4ef21d388b81a90419aaeda459afe94e4be9539",
           "extractor": "deterministic"
         },
         {
-          "id": "crown-coins-discovered-37ed9b40c2b2",
-          "url": "https://help.crowncoinscasino.com/en/articles/9183333-how-can-i-cancel-my-redemption",
-          "finalUrl": "https://help.crowncoinscasino.com/en/articles/9183333-how-can-i-cancel-my-redemption",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "id": "crown-coins-discovered-61e26e8697a8",
+          "url": "https://help.crowncoinscasino.com/en/articles/9183331-how-do-i-redeem-my-prize-via-instant-bank-transfer-ibt",
+          "finalUrl": "https://help.crowncoinscasino.com/en/articles/9183331-how-do-i-redeem-my-prize-to-my-bank-account",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "discovered_terms_or_offer",
           "discoveredFrom": "crown-coins-discovered-b57b11f5ef62",
           "depth": 2,
           "offerCoverage": "not_established_by_readability",
           "status": "ok",
-          "provider": "direct",
+          "provider": "firecrawl",
           "attempts": [
             {
               "provider": "direct",
+              "status": "error",
+              "error": "unsafe_source_url"
+            },
+            {
+              "provider": "firecrawl",
               "status": "ok"
             }
           ],
-          "textHash": "6c70ae7d5727878e3ee3bd7b105533ac80c7f9937bf587ea871459e03405cee9",
+          "textHash": "d7bf0e1f7f4441ea0dea8b0f3ccb4d75dcdd510dc6bf428154556354dd1e9304",
           "extractor": "deterministic"
         }
       ]
@@ -2631,12 +2648,12 @@
       "slug": "modo",
       "name": "Modo",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2644,15 +2661,15 @@
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2660,7 +2677,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2668,32 +2685,32 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -2703,7 +2720,7 @@
           "id": "modo-cash",
           "url": "https://support.modo.us/en_us/redeem-sc-to-a-bank-account-or-debit-card-rykrh1gZx",
           "finalUrl": "https://support.modo.us/en_us/what-do-i-need-to-redeem-sc-to-a-bank-account-or-debit-card-rykrh1gZx",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_minimum",
           "discoveredFrom": null,
           "depth": 0,
@@ -2725,7 +2742,7 @@
           "id": "modo-daily",
           "url": "https://support.modo.us/en_us/daily-bonus-HJo7NJWPMl",
           "finalUrl": "https://support.modo.us/en_us/daily-bonus-HJo7NJWPMl",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -2749,7 +2766,7 @@
           "id": "modo-rules",
           "url": "https://modo.us/promo-rules.pdf",
           "finalUrl": "https://modo.us/promo-rules.pdf",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -2769,7 +2786,7 @@
           "id": "modo-time",
           "url": "https://support.modo.us/en_us/how-long-does-sc-redemption-processing-take-HJqtAiElzg",
           "finalUrl": "https://support.modo.us/en_us/how-long-does-it-take-to-redeem-sc-HJqtAiElzg",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_time",
           "discoveredFrom": null,
           "depth": 0,
@@ -2793,28 +2810,28 @@
       "slug": "zula",
       "name": "Zula Casino",
       "productMode": "sweepstakes",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2822,23 +2839,23 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2846,16 +2863,16 @@
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -2865,7 +2882,7 @@
           "id": "zula-daily",
           "url": "https://www.zulacasino.com/promotions/promo/daily-login-bonus",
           "finalUrl": "https://www.zulacasino.com/promotions/promo/daily-login-bonus",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -2889,7 +2906,7 @@
           "id": "zula-rules",
           "url": "https://www.zulacasino.com/api/Document/ContentPage/sweeps-rules.pdf",
           "finalUrl": "https://www.zulacasino.com/api/Document/ContentPage/sweeps-rules.pdf",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -2909,7 +2926,7 @@
           "id": "zula-signup",
           "url": "https://www.zulacasino.com/promotions/promo/zula-casino-sign-up-promotion",
           "finalUrl": "https://www.zulacasino.com/promotions/promo/zula-casino-sign-up-promotion",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -2935,28 +2952,28 @@
       "slug": "sportzino",
       "name": "Sportzino",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -2964,40 +2981,40 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -3007,7 +3024,7 @@
           "id": "sportzino-daily",
           "url": "https://sportzino.com/promotions/promo/daily-login-bonus/",
           "finalUrl": "https://sportzino.com/promotions/promo/daily-login-bonus",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -3031,7 +3048,7 @@
           "id": "sportzino-rules",
           "url": "https://sportzino.com/api/Document/ContentPage/sweeps-rules.pdf",
           "finalUrl": "https://sportzino.com/api/Document/ContentPage/sweeps-rules.pdf",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -3051,7 +3068,7 @@
           "id": "sportzino-signup",
           "url": "https://sportzino.com/promotions/promo/sign-up-promotion/",
           "finalUrl": "https://sportzino.com/promotions/promo/sign-up-promotion",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -3077,12 +3094,12 @@
       "slug": "luckyland",
       "name": "LuckyLand Casino",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3090,15 +3107,15 @@
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3106,7 +3123,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3114,7 +3131,7 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3122,7 +3139,7 @@
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3130,7 +3147,7 @@
         "verification": {
           "label": "Verification requirements",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3138,7 +3155,7 @@
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3149,7 +3166,7 @@
           "id": "luckyland-cash",
           "url": "https://help.luckylandcasino.com/article/LLC-What-you-need-to-know-to-redeem-your-prize",
           "finalUrl": "https://help.luckylandcasino.com/article/LLC-What-you-need-to-know-to-redeem-your-prize",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_minimum",
           "discoveredFrom": null,
           "depth": 0,
@@ -3171,7 +3188,7 @@
           "id": "luckyland-home",
           "url": "https://luckylandcasino.com/",
           "finalUrl": "https://luckylandcasino.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -3195,7 +3212,7 @@
           "id": "luckyland-rules",
           "url": "https://luckylandcasino.com/legal/sweeps-rules",
           "finalUrl": "https://luckylandcasino.com/legal/sweeps-rules",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -3218,7 +3235,7 @@
           "id": "luckyland-time",
           "url": "https://help.luckylandcasino.com/article/LLC-How-long-do-redemptions-take-to-process",
           "finalUrl": "https://help.luckylandcasino.com/article/LLC-How-long-do-redemptions-take-to-process",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_time",
           "discoveredFrom": null,
           "depth": 0,
@@ -3242,28 +3259,28 @@
       "slug": "rolling-riches",
       "name": "Rolling Riches",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3271,40 +3288,40 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -3314,7 +3331,7 @@
           "id": "rolling-riches-cash",
           "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20922084007949-What-is-the-minimum-amount-of-Sweepstake-Coins-I-can-redeem-for-a-prize",
           "finalUrl": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20922084007949-What-is-the-minimum-amount-of-Sweepstake-Coins-I-can-redeem-for-a-prize",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_minimum",
           "discoveredFrom": null,
           "depth": 0,
@@ -3338,7 +3355,7 @@
           "id": "rolling-riches-home",
           "url": "https://www.rollingriches.com/",
           "finalUrl": "https://www.rollingriches.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -3362,7 +3379,7 @@
           "id": "rolling-riches-methods",
           "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20922390069645-Does-Rolling-Riches-offer-cash-and-gift-cards-for-redemption",
           "finalUrl": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20922390069645-Does-Rolling-Riches-offer-cash-and-gift-cards-for-redemption",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -3386,7 +3403,7 @@
           "id": "rolling-riches-rules",
           "url": "https://s3.us-west-1.amazonaws.com/aws.rollingriches.com/rollingriches/PDFs/Rolling+Riches+Terms+and+Conditions+FINAL+1-19+Paysafe.pdf",
           "finalUrl": "https://s3.us-west-1.amazonaws.com/aws.rollingriches.com/rollingriches/PDFs/Rolling+Riches+Terms+and+Conditions+FINAL+1-19+Paysafe.pdf",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -3406,7 +3423,7 @@
           "id": "rolling-riches-time",
           "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/35847661821837-What-redemption-options-does-Rolling-Riches-have",
           "finalUrl": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/35847661821837-What-redemption-options-does-Rolling-Riches-have",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_time",
           "discoveredFrom": null,
           "depth": 0,
@@ -3432,36 +3449,36 @@
       "slug": "high5",
       "name": "High 5 Casino",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3469,32 +3486,32 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -3504,7 +3521,7 @@
           "id": "high5-daily",
           "url": "https://high5casino.com/promotions/daily-bonus/",
           "finalUrl": "https://high5casino.com/promotions/daily-bonus/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -3524,7 +3541,7 @@
           "id": "high5-redemption",
           "url": "https://high5casino.com/helpcenter/how-to-redeem-real-prizes/",
           "finalUrl": "https://high5casino.com/helpcenter/how-to-redeem-real-prizes/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -3544,7 +3561,7 @@
           "id": "high5-rules",
           "url": "https://high5casino.com/helpcenter/legal/",
           "finalUrl": "https://high5casino.com/helpcenter/legal/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -3564,7 +3581,7 @@
           "id": "high5-signup",
           "url": "https://high5casino.com/promotions/sign-up-bonus/",
           "finalUrl": "https://high5casino.com/promotions/sign-up-bonus/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -3586,28 +3603,28 @@
       "slug": "chanced",
       "name": "Chanced",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "stale",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": "2026-12-08T18:23:22.428Z",
           "quotes": [],
           "note": "Previous evidence retained; not confirmed in this run."
@@ -3615,7 +3632,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3623,32 +3640,32 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -3658,7 +3675,7 @@
           "id": "chanced-cash",
           "url": "https://chanced.com/payment-faq/",
           "finalUrl": "https://chanced.com/payment-faq/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "redemption_help",
           "discoveredFrom": null,
           "depth": 0,
@@ -3682,7 +3699,7 @@
           "id": "chanced-home",
           "url": "https://chanced.com/",
           "finalUrl": "https://chanced.com/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -3699,14 +3716,14 @@
               "status": "ok"
             }
           ],
-          "textHash": "0c77924522470fd04da24e120b1dbd7083732a9d114e381546164badd5a49f93",
+          "textHash": "632d96e5e36cc8394bb6e04a0436c9372f004b3ed847a033f383e45cefe853a2",
           "extractor": "deterministic"
         },
         {
           "id": "chanced-rules",
           "url": "https://chanced.com/sweeps-rules/",
           "finalUrl": "https://chanced.com/sweeps-rules/",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -3732,28 +3749,28 @@
       "slug": "fortune-wins",
       "name": "Fortune Wins",
       "productMode": "unverified",
-      "checkedAt": "2026-12-28T16:37:25.371Z",
+      "checkedAt": "2026-12-29T14:59:36.187Z",
       "fields": {
         "welcome": {
           "label": "Welcome offer",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "daily": {
           "label": "Recurring daily reward",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "purchase": {
           "label": "Public purchase packages",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3761,7 +3778,7 @@
         "playthrough": {
           "label": "Playthrough",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3769,7 +3786,7 @@
         "minimum": {
           "label": "Redemption minimums and caps",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3777,7 +3794,7 @@
         "timing": {
           "label": "Published redemption timing and methods",
           "status": "unavailable",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "lastObservedAt": null,
           "quotes": [],
           "note": "No supported passage collected. This does not mean the feature is absent."
@@ -3785,16 +3802,16 @@
         "verification": {
           "label": "Verification requirements",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         },
         "restrictions": {
           "label": "Operator-stated restrictions",
           "status": "observed",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
-          "lastObservedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
+          "lastObservedAt": "2026-12-29T14:59:36.187Z",
           "quotes": [],
           "note": "Operator source passages, not independently verified outcomes."
         }
@@ -3804,7 +3821,7 @@
           "id": "fortune-wins-daily",
           "url": "https://fortunewins.com/promotions/promo/daily-bonus",
           "finalUrl": "https://fortunewins.com/promotions/promo/daily-bonus",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "daily_reward",
           "discoveredFrom": null,
           "depth": 0,
@@ -3824,7 +3841,7 @@
           "id": "fortune-wins-signup",
           "url": "https://fortunewins.com/promotions/promo/sign-up-bonus",
           "finalUrl": "https://fortunewins.com/promotions/promo/sign-up-bonus",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "signup_offer",
           "discoveredFrom": null,
           "depth": 0,
@@ -3844,7 +3861,7 @@
           "id": "fortune-wins-terms",
           "url": "https://fortunewins.com/terms-and-conditions",
           "finalUrl": "https://fortunewins.com/terms-and-conditions",
-          "checkedAt": "2026-12-28T16:37:25.371Z",
+          "checkedAt": "2026-12-29T14:59:36.187Z",
           "purpose": "sweepstakes_rules",
           "discoveredFrom": null,
           "depth": 0,
@@ -4197,6 +4214,24 @@
     }
   ],
   "events": [
+    {
+      "operator": "zonko",
+      "field": "welcome",
+      "label": "Welcome offer",
+      "type": "source_wording_changed",
+      "observedAt": "2026-12-29T14:59:36.187Z",
+      "before": [],
+      "after": []
+    },
+    {
+      "operator": "chumba",
+      "field": "timing",
+      "label": "Published redemption timing and methods",
+      "type": "source_wording_changed",
+      "observedAt": "2026-12-29T14:59:36.187Z",
+      "before": [],
+      "after": []
+    },
     {
       "operator": "lucky-bunny",
       "field": "daily",
@@ -8678,27 +8713,42 @@
       "observedAt": "2026-10-09T13:15:14.360Z",
       "before": [],
       "after": []
-    },
-    {
-      "operator": "high5",
-      "field": "minimum",
-      "label": "Redemption minimums and caps",
-      "type": "source_wording_changed",
-      "observedAt": "2026-10-09T13:15:14.360Z",
-      "before": [],
-      "after": []
-    },
-    {
-      "operator": "high5",
-      "field": "timing",
-      "label": "Published redemption timing and methods",
-      "type": "source_wording_changed",
-      "observedAt": "2026-10-09T13:15:14.360Z",
-      "before": [],
-      "after": []
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-29T14-59-36-187Z-52546982506-1",
+      "observedAt": "2026-12-29T14:59:36.187Z",
+      "extractorVersion": "1.1.1",
+      "githubRunUrl": "https://github.com/sunmer/social-casino-index/actions/runs/52546982506",
+      "metrics": {
+        "attempted": 100,
+        "readable": 93,
+        "failed": 7,
+        "deterministicFields": 22,
+        "modelFields": 0,
+        "cached": 76
+      },
+      "operators": 21,
+      "coveredFields": 107,
+      "totalFields": 168,
+      "changes": 2,
+      "baselines": 0,
+      "providerCalls": {
+        "direct": 100,
+        "firecrawl": 72,
+        "brightdata": 0,
+        "model": 0
+      },
+      "requestLimits": {
+        "direct": 100,
+        "firecrawl": 95,
+        "brightdata": 10,
+        "model": 22
+      },
+      "firecrawlCreditsReported": 66,
+      "firecrawlResponsesWithCredits": 66
+    },
     {
       "id": "2026-12-28T16-37-25-371Z-52338490137-1",
       "observedAt": "2026-12-28T16:37:25.371Z",
@@ -11635,44 +11685,11 @@
       },
       "firecrawlCreditsReported": 75,
       "firecrawlResponsesWithCredits": 75
-    },
-    {
-      "id": "2026-09-27T05-06-10-399Z-36296192801-1",
-      "observedAt": "2026-09-27T05:06:10.399Z",
-      "extractorVersion": "1.1.1",
-      "githubRunUrl": "https://github.com/gqerpjoi23r/social-casino-index/actions/runs/36296192801",
-      "metrics": {
-        "attempted": 70,
-        "readable": 68,
-        "failed": 2,
-        "deterministicFields": 41,
-        "modelFields": 0,
-        "cached": 42
-      },
-      "operators": 15,
-      "coveredFields": 72,
-      "totalFields": 120,
-      "changes": 8,
-      "baselines": 11,
-      "providerCalls": {
-        "direct": 70,
-        "firecrawl": 46,
-        "brightdata": 0,
-        "model": 0
-      },
-      "requestLimits": {
-        "direct": 70,
-        "firecrawl": 65,
-        "brightdata": 10,
-        "model": 16
-      },
-      "firecrawlCreditsReported": 46,
-      "firecrawlResponsesWithCredits": 46
     }
   ],
   "publication": {
-    "runId": "2026-12-28T16-37-25-371Z-52338490137-1",
-    "lastSuccessfulRefresh": "2026-12-28T16:53:49.943Z",
+    "runId": "2026-12-29T14-59-36-187Z-52546982506-1",
+    "lastSuccessfulRefresh": "2026-12-29T15:18:36.493Z",
     "staleAfterHours": 36
   }
 }
